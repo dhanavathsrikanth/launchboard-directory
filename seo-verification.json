@@ -1,0 +1,235 @@
+{
+  "approvedProducts": 31,
+  "sitemapEntries": 210,
+  "indexable": true,
+  "checks": [
+    {
+      "name": "Sitemap returns XML and unique canonical URLs",
+      "passed": true
+    },
+    {
+      "name": "Every approved product is present and nonpublic products are absent",
+      "passed": true
+    },
+    {
+      "name": "Robots and sitemap agree with indexing configuration",
+      "passed": true
+    },
+    {
+      "name": "Every approved listing has a machine-readable discovery link",
+      "passed": true
+    },
+    {
+      "name": "Listing agentskills-codes: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing augela: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing bill-of-sale-app: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing cloutstack: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing craked-dev: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing developer-tools-pro: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing fastminify: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing fetchbean: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing gigmap: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing homy: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing jobloom: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing launchwise: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing liveclock-online: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing mailient: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing makebpm: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing nativeship: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing prava-ai: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing rayxis-gifts: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing revenuebug: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing roman-urdu-to-english-converter: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing searchspot: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing seedance-2-5: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing seobeast: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing sidekik: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing skylab: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing sociomee-ai: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing speedyindex: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing spotyourbid: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing toolpdfs: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing tourr: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Listing widgetkraft: website anchor, canonical and structured facts",
+      "passed": true
+    },
+    {
+      "name": "Guide best-product-hunt-alternatives-2026: unique metadata, visible answers and matching schema",
+      "passed": true
+    },
+    {
+      "name": "Guide best-product-hunt-alternatives-2026: Markdown canonical",
+      "passed": true
+    },
+    {
+      "name": "Guide choosing-startup-directories: unique metadata, visible answers and matching schema",
+      "passed": true
+    },
+    {
+      "name": "Guide choosing-startup-directories: Markdown canonical",
+      "passed": true
+    },
+    {
+      "name": "Product directory targets the main topic with collection and visible FAQ data",
+      "passed": true
+    },
+    {
+      "name": "Filtered catalog pages allow indexing and following",
+      "passed": true
+    },
+    {
+      "name": "Invalid route excluded: /tools/seo-checker/extra",
+      "passed": true
+    },
+    {
+      "name": "Invalid route excluded: /blog/not-a-real-guide",
+      "passed": true
+    },
+    {
+      "name": "Invalid route excluded: /products/not-a-real-product",
+      "passed": true
+    },
+    {
+      "name": "Default social image is a PNG response",
+      "passed": true
+    },
+    {
+      "name": "Approved listing badge returns safe SVG artwork",
+      "passed": true
+    },
+    {
+      "name": "Unknown listings cannot generate a badge",
+      "passed": true
+    },
+    {
+      "name": "Public page allows indexing: /tools/domain-rating",
+      "passed": true
+    },
+    {
+      "name": "Public page allows indexing: /tools/bulk-domain-rating",
+      "passed": true
+    },
+    {
+      "name": "Public page allows indexing: /products/agentskills-codes/reviews",
+      "passed": true
+    },
+    {
+      "name": "Public page allows indexing: /categories",
+      "passed": true
+    },
+    {
+      "name": "Public page allows indexing: /upcoming",
+      "passed": true
+    },
+    {
+      "name": "Backlink checker rejects unpublished or unknown listings",
+      "passed": true
+    },
+    {
+      "name": "Backlink checker rejects requests from another website",
+      "passed": true
+    },
+    {
+      "name": "Public streak leaderboard is indexable and discoverable",
+      "passed": true
+    },
+    {
+      "name": "Live official website returns a source backlink result within the response limit",
+      "passed": true
+    },
+    {
+      "name": "Repeated checks are rate limited",
+      "passed": true
+    }
+  ]
+}

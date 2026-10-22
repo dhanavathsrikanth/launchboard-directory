@@ -1,0 +1,56 @@
+[
+  {
+    "path": "/dashboard",
+    "heading": "Welcome back, rathod",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "path": "/dashboard/products",
+    "heading": "My products",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "path": "/dashboard/analytics",
+    "heading": "Analytics",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "path": "/dashboard/streaks",
+    "heading": "Daily streaks",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "path": "/dashboard/profile",
+    "heading": "Maker profile",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "path": "/dashboard/settings",
+    "heading": "Settings",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "path": "/dashboard/notifications",
+    "heading": "Notifications",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "path": "/dashboard/directory-submissions",
+    "heading": "Directory submissions",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "path": "/dashboard/products/new",
+    "heading": "Submit a launch",
+    "overflow": false,
+    "width": 390
+  }
+]

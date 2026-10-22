@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {buildSeoReport,decodeHtml} from '../lib/seo-audit';
+const html=`<html lang=en><title>A useful website title for makers &amp; teams</title><meta name=description content="${'A'.repeat(130)}"><meta name=viewport content="width=device-width"><meta property="og:title" content="Product"><meta property="og:image" content="https://example.com/image.png"><link rel=canonical href="https://example.com/"><h1>Hello &amp; welcome</h1></html>`;
+const page={url:'https://example.com/',status:200,body:html,headers:{}};
+test('all eleven checks pass with decoded text and complete metadata',()=>{const r=buildSeoReport(page,{status:200,body:'User-agent: *\nSitemap: https://example.com/sitemap.xml'});assert.equal(r.score,100);assert.equal(r.checks.length,11);assert.equal(r.title,'A useful website title for makers & teams');assert.equal(r.h1[0],'Hello & welcome');});
+test('reports actual failures and consistent score',()=>{const r=buildSeoReport({...page,status:404,body:'<html><title>Short</title><h1>One</h1><h1>Two</h1>'},null);assert.equal(r.checks.find(c=>c.id==='status')?.pass,false);assert.equal(r.checks.find(c=>c.id==='h1')?.pass,false);assert.equal(r.checks.find(c=>c.id==='sitemap')?.pass,false);assert.equal(r.score,Math.round(r.checks.filter(c=>c.pass).length/11*100));});
+test('recognizes case-insensitive noindex in headers and duplicate meta',()=>{for(const p of [{...page,headers:{'x-robots-tag':'NOINDEX, follow'}},{...page,body:html+'<meta name=robots content=follow><meta name=robots content=NOINDEX>'}])assert.equal(buildSeoReport(p,null).checks.find(c=>c.id==='robots')?.pass,false);});
+test('does not accept an error page containing a sitemap line',()=>assert.equal(buildSeoReport(page,{status:404,body:'Sitemap: https://example.com/map.xml'}).checks.find(c=>c.id==='sitemap')?.pass,false));
+test('decodes named and numeric entities without turning them into markup',()=>assert.equal(decodeHtml('&amp; &#38; &#x1F680; &lt;script&gt; &#99999999;'),'& & 🚀 <script> �'));

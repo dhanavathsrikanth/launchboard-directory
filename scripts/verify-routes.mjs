@@ -1,0 +1,9 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const slugs=JSON.parse(await readFile(new URL('../lib/tool-slugs.json',import.meta.url),'utf8'));
+const base=process.env.LAUNCHBOARD_URL||'http://localhost:3000';
+const routes=['/','/products','/products/skylab','/categories','/categories/ai','/pricing','/about','/top','/recent','/upcoming','/week','/compare','/compare/skylab-vs-homy','/tags','/tech','/platform','/alternatives','/makers','/country','/streaks','/directories','/directories/leaderboard','/directories/product-hunt','/newsletter','/feeds','/embed','/blog','/blog/launch-checklist','/faq','/why','/affiliates','/stats','/mcp','/cli','/terms','/privacy','/refund-policy','/cookies','/tools',...slugs.map(s=>'/tools/'+s),'/v1','/v1/search?q=AI','/v1/leaderboard','/v1/products/skylab','/api/mcp','/api/ai','/api/widget','/products/rss.xml','/launches/rss.xml','/blog/rss.xml','/blog/atom.xml','/blog/feed.json','/.well-known/mcp.json','/.well-known/mcp/server-card.json','/.well-known/api-catalog'];
+const results=[];
+for(let index=0;index<routes.length;index+=4){await Promise.all(routes.slice(index,index+4).map(async path=>{try{const r=await fetch(base+path,{signal:AbortSignal.timeout(60000)});const body=await r.text();const ok=r.status===200&&!body.includes('data-next-error-message');results.push({path,status:r.status,ok});if(!ok)console.log('FAIL',path,r.status);}catch(error){results.push({path,ok:false,error:error.message});console.log('FAIL',path,error.message);}}));if((index+4)%16===0)console.log('Checked',Math.min(index+4,routes.length),'routes');}
+await writeFile(new URL('../route-verification.json',import.meta.url),JSON.stringify({at:new Date().toISOString(),results},null,2));
+console.log(`${results.filter(r=>r.ok).length}/${results.length} public routes passed`);
+process.exitCode=results.some(r=>!r.ok)?1:0;

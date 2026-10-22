@@ -1,0 +1,2 @@
+import {SITE} from '@/lib/site';
+export async function GET(_:Request,{params}:{params:Promise<{document:string[]}>}){const path=(await params).document.join('/');if(path==='mcp.json'||path==='mcp/server-card.json')return Response.json({name:SITE.name,version:'1.0.0',transport:'streamable-http',url:SITE.url+'/api/mcp',tools:['search','leaderboard','product','directories']});if(path==='api-catalog')return Response.json({linkset:[{anchor:SITE.url,service_desc:[{href:SITE.url+'/openapi.json',type:'application/vnd.oai.openapi+json'}]}]});return new Response(null,{status:404});}

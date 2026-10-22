@@ -1,0 +1,3 @@
+import {apiData} from '@/lib/public-api';
+export const dynamic='force-dynamic';
+export async function GET(request:Request,{params}:{params:Promise<{endpoint?:string[]}>}){const path=(await params).endpoint??[];if(!path.length)return Response.json({endpoints:{search:'/v1/search?q=',leaderboard:'/v1/leaderboard',product:'/v1/products/{slug}',directories:'/v1/directories'},openapi:'/openapi.json'});try{const q=Object.fromEntries(new URL(request.url).searchParams);const name=path[0]==='products'?'product':path[0];return Response.json({data:await apiData(name,{...q,slug:path[1]})},{headers:{'access-control-allow-origin':'*'}});}catch(e){return Response.json({error:(e as Error).message},{status:404});}}

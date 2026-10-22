@@ -1,0 +1,33 @@
+import {notFound} from 'next/navigation';
+import {pageMetadata} from './seo';
+import {posts,directories} from './resources';
+import {toolCatalog} from './tool-catalog';
+import {toolDescriptions} from './tool-descriptions';
+import {taxonomyProducts,publicMakers} from './directory-data';
+import {slugifyCategory} from './site';
+const hubs:Record<string,[string,string]>={
+ tools:['Free launch and SEO tools','Practical tools for metadata, sitemaps, copy, product launches and public website checks. Preview results and export what you need.'],
+ blog:['Startup launch and product discovery guides','Practical guides to choosing software, evaluating launch platforms and preparing a useful product listing.'],
+ directories:['Startup directories for product submissions','Compare curated startup submission directories by audience, pricing and dated reference link information. Check eligibility before submitting.'],
+ top:['Top products by community upvotes','Browse approved products ranked by community upvotes. Explore pricing, categories and permanent product pages.'],
+ recent:['Recently launched software products','Discover newly approved software products, their pricing and their makers.'],upcoming:['Upcoming product launches','Preview approved products scheduled for a future launch week.'],
+ makers:['Independent makers and software founders','Meet founders with approved product listings and explore what they are building.'],
+ categories:['Software categories and startup products','Browse approved software products by category, from AI and productivity to developer tools.'],
+ alternatives:['Software alternatives directory','Find products whose makers identify them as alternatives to existing software. Compare actual product facts and official websites.'],
+ tags:['Browse software by product tag','Explore approved listings using tags supplied by their makers.'],tech:['Software by technology stack','Discover approved products by the technologies their makers use.'],platform:['Software by platform','Find web, mobile, desktop and developer products by their supported platform.'],
+ compare:['Compare software products','Compare products in the same category by pricing, description, community feedback and official website.'],country:['Makers by country','Explore public founder profiles and their approved product listings by country.'],week:['Weekly product launch archive','Browse permanent weekly boards and revisit approved product launches.'],
+ faq:['Product directory FAQ','Answers about submitting products, approval, public listings, backlinks, reviews and discovery.'],why:['Why list your startup product?','Give your product a permanent, reviewed listing with an official website link and useful discovery information.'],
+ 'listing-policy':['Listing and backlink policy','How approved listings, ordinary website links, paid advertisements and product moderation work on Launchboard.'],
+ streaks:['Maker activity streak leaderboard','Explore public maker activity streaks and discover products supported by the community.'],
+ stats:['Live directory statistics','Current product, maker, upvote and review counts from the catalog.'],pricing:['Product launch plans and placement requests','Review free product listings and optional placement requests. Every approved ordinary listing includes an official website link.'],
+ newsletter:['Product launch newsletter','Join the list for the planned product launch newsletter, or follow the live product feeds.'],feeds:['Product and journal RSS feeds','Follow approved product launches and original guides with RSS, Atom and JSON feeds.'],mcp:['Product directory MCP server','Connect read-only clients to the approved product catalog using Model Context Protocol.'],cli:['Product directory API and CLI','Search approved products and retrieve product facts through the public read-only API.'],embed:['Product launch board widget','Embed the current weekly product board on your website.'],affiliates:['Partner with Launchboard','Apply for a relevant product discovery or maker community partnership.'],
+};
+export async function routeMetadata(path:string[],query:Record<string,string|undefined>={}){
+ const [root,sub]=path;if(path.length>2||(!hubs[root]&&!['refund-policy','cookies'].includes(root)))notFound();const canonical='/'+path.join('/');
+ if(root==='blog'&&sub){const post=posts.find(p=>p.slug===sub);if(!post)notFound();return {...pageMetadata(post.title,post.description,canonical,{article:true,modified:post.updated}),alternates:{canonical,types:{'text/markdown':'/api/md/blog--'+post.slug}}};}
+ if(root==='tools'&&sub){const tool=toolCatalog.find(t=>t.slug===sub);if(!tool)notFound();return pageMetadata(tool.title,toolDescriptions[sub]??`${tool.title}: ${tool.remote?'inspect a public HTTPS website and review the findings':'prepare your input and generate a copyable, downloadable result'}.`,canonical);}
+ if(root==='directories'&&sub){if(sub==='leaderboard')return pageMetadata('Startup directory DR reference leaderboard','Compare curated directories using dated Ahrefs Domain Rating reference scores. These are snapshots, not live authority measurements.',canonical);const d=directories.find(d=>d.slug===sub);if(!d)notFound();return pageMetadata(`${d.name}: listing and submission guide`,`${d.name} is a ${d.category.toLowerCase()} destination. Review reference pricing, submission considerations and the official website.`,canonical);}
+ if(['tags','tech','platform','alternatives'].includes(root)&&sub){const rows=await taxonomyProducts();const key=root==='platform'?'platforms':root;const names=rows.flatMap(r=>{const a=(r.data as Record<string,unknown>)?.[key];return Array.isArray(a)?a.filter((v):v is string=>typeof v==='string'):[];});const name=names.find(n=>slugifyCategory(n)===sub);if(!name)notFound();return pageMetadata(root==='alternatives'?`${name} alternatives`:root==='tech'?`Software built with ${name}`:`${name} products`, `Explore approved products ${root==='alternatives'?'listed by their makers as alternatives to':root==='tech'?'built with':'tagged with'} ${name}. Compare descriptions, pricing, categories and official websites.`,canonical);}
+ if(root==='makers'&&sub){const m=(await publicMakers()).find(m=>m.username===sub);if(!m)notFound();const data=m.data as Record<string,string>;const name=[data.firstName,data.lastName].filter(Boolean).join(' ')||sub;return pageMetadata(`${name}: products and maker profile`,data.headline||`Explore approved products from ${name} and their public maker profile.`,canonical);}
+ const entry=hubs[root];return pageMetadata(sub?`${sub.replaceAll('-',' ')} — ${entry?.[0]??root}`:entry?.[0]??root.replaceAll('-',' '),entry?.[1]??'Explore reviewed products and useful launch resources.',canonical);
+}

@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "name": "Authentication required: /dashboard",
+      "passed": true
+    },
+    {
+      "name": "Authentication required: /dashboard/products",
+      "passed": true
+    },
+    {
+      "name": "Authentication required: /dashboard/analytics",
+      "passed": true
+    },
+    {
+      "name": "Authentication required: /dashboard/streaks",
+      "passed": true
+    },
+    {
+      "name": "Authentication required: /dashboard/profile",
+      "passed": true
+    },
+    {
+      "name": "Authentication required: /dashboard/settings",
+      "passed": true
+    },
+    {
+      "name": "Authentication required: /dashboard/notifications",
+      "passed": true
+    },
+    {
+      "name": "Authentication required: /dashboard/directory-submissions",
+      "passed": true
+    },
+    {
+      "name": "Authentication required: /dashboard/products/new",
+      "passed": true
+    },
+    {
+      "name": "Browser-created draft remains private after edit and resave",
+      "passed": true
+    },
+    {
+      "name": "Unpublished product is not publicly exposed: /products/launchboard-dashboard-qa-draft",
+      "passed": true
+    },
+    {
+      "name": "Unpublished product is not publicly exposed: /api/badge/launchboard-dashboard-qa-draft",
+      "passed": true
+    },
+    {
+      "name": "Public discovery excludes all unpublished products",
+      "passed": true
+    }
+  ],
+  "browserChecks": {
+    "desktopWorkspacePages": 8,
+    "mobileWorkspaceViews": 9,
+    "mobileWidth": 390,
+    "horizontalOverflow": false,
+    "liveProfilePreview": true,
+    "websiteMetadataImport": true,
+    "privateDraftCreateAndEdit": true,
+    "analytics7DayFilter": true,
+    "csvDownloadAndContents": true,
+    "directoryPlanSelection": true,
+    "temporaryDraftCleanedUp": true,
+    "profilePictureUpload": "Browser automation blocked by extension file-access setting; validation covered by regression tests."
+  }
+}

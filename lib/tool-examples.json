@@ -1,0 +1,230 @@
+{
+  "ai-txt-generator": [
+    "https://example.com",
+    "Acme"
+  ],
+  "backlink-value-calculator": [
+    "60",
+    "1000"
+  ],
+  "broken-link-checker": [
+    "https://example.com"
+  ],
+  "canonical-url-checker": [
+    "https://example.com"
+  ],
+  "cookie-policy-generator": [
+    "Acme",
+    "Acme Ltd"
+  ],
+  "csv-to-markdown": [
+    "name,tier\nAcme,free"
+  ],
+  "dns-lookup": [
+    "https://example.com"
+  ],
+  "dofollow-nofollow-checker": [
+    "https://example.com"
+  ],
+  "email-auth-checker": [
+    "https://example.com"
+  ],
+  "email-signature-generator": [
+    "Alex Maker",
+    "Founder"
+  ],
+  "faq-schema-generator": [
+    "What is Acme?\nA product for makers."
+  ],
+  "geo-checker": [
+    "https://example.com"
+  ],
+  "heading-analyzer": [
+    "https://example.com"
+  ],
+  "hreflang-checker": [
+    "https://example.com"
+  ],
+  "html-to-markdown": [
+    "<h1>Hello</h1><p>Useful <strong>tools</strong>.</p><ol><li>First</li><li>Second</li></ol>"
+  ],
+  "http-header-checker": [
+    "https://example.com"
+  ],
+  "image-alt-checker": [
+    "https://example.com"
+  ],
+  "indexnow-tester": [
+    "https://example.com",
+    "launchboard-audit-key"
+  ],
+  "iso-week": [
+    "2026-10-22"
+  ],
+  "json-to-markdown": [
+    "{\"name\":\"Acme\",\"features\":[\"fast\",\"simple\"]}"
+  ],
+  "keyword-density": [
+    "Makers build useful tools. These tools save time for small teams. Test your launch before sharing it.",
+    "tools"
+  ],
+  "keyword-difficulty": [
+    "project tracking for small teams"
+  ],
+  "keyword-generator": [
+    "project tracking",
+    "makers"
+  ],
+  "llms-txt-generator": [
+    "https://example.com/\nhttps://example.com/docs",
+    "Acme"
+  ],
+  "llms-txt-validator": [
+    "https://example.com"
+  ],
+  "mcp-json-generator": [
+    "https://example.com/api/mcp",
+    "Acme"
+  ],
+  "meta-description": [
+    "A useful product that helps makers organise launch ideas and build better tools. Try a focused workspace for your next project.",
+    "Acme \u2014 Tools for makers"
+  ],
+  "meta-tags-checker": [
+    "https://example.com"
+  ],
+  "open-graph": [
+    "Useful tools for makers",
+    "Acme"
+  ],
+  "page-speed-checker": [
+    "https://example.com",
+    "mobile"
+  ],
+  "paste-to-markdown": [
+    "Messy copy\n\n\u2022 First item\n\u2022 Second item"
+  ],
+  "press-kit-generator": [
+    "A workspace for product launches.",
+    "Acme"
+  ],
+  "privacy-policy-generator": [
+    "Acme",
+    "Acme Ltd"
+  ],
+  "readability-checker": [
+    "Makers build useful tools. These tools save time for small teams. Test your launch before sharing it."
+  ],
+  "reading-time": [
+    "Makers build useful tools. These tools save time for small teams. Test your launch before sharing it.",
+    "250"
+  ],
+  "redirect-checker": [
+    "https://example.com"
+  ],
+  "redirect-generator": [
+    "/old-page",
+    "https://example.com/new-page"
+  ],
+  "robots-txt-generator": [
+    "https://example.com",
+    "/admin/\n/private/"
+  ],
+  "robots-txt-tester": [
+    "https://example.com"
+  ],
+  "schema-markup-checker": [
+    "https://example.com"
+  ],
+  "seo-checker": [
+    "https://example.com"
+  ],
+  "serp-preview": [
+    "Useful tools for makers. Organise ideas, review progress, and ship a stronger product launch with Acme.",
+    "Acme \u2014 Tools for makers"
+  ],
+  "show-hn-title-scorer": [
+    "Show HN: A small tool for tracking project ideas"
+  ],
+  "sitemap-analytics": [
+    "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+  ],
+  "sitemap-checker": [
+    "https://screenshotapi.tech/sitemap.xml"
+  ],
+  "sitemap-compare": [
+    "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>",
+    "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/about</loc></url></urlset>"
+  ],
+  "sitemap-frequency-analyzer": [
+    "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+  ],
+  "sitemap-generator": [
+    "https://example.com/\nhttps://example.com/pricing"
+  ],
+  "sitemap-index-generator": [
+    "https://example.com/sitemap-1.xml\nhttps://example.com/sitemap-2.xml"
+  ],
+  "sitemap-link-counter": [
+    "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+  ],
+  "sitemap-split-merge": [
+    "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>",
+    ""
+  ],
+  "sitemap-url-extractor": [
+    "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+  ],
+  "sitemap-validator": [
+    "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+  ],
+  "slug-generator": [
+    "Caf\u00e9 launch tools",
+    "blog"
+  ],
+  "ssl-checker": [
+    "https://example.com"
+  ],
+  "startup-name-generator": [
+    "launch"
+  ],
+  "startup-validation": [
+    "Makers lose track of useful launch feedback. A shared feedback inbox reduces this work.",
+    "Indie software founders"
+  ],
+  "tagline-generator": [
+    "Organise product feedback",
+    "small teams"
+  ],
+  "terms-of-service-generator": [
+    "Acme",
+    "Acme Ltd"
+  ],
+  "title-tag-generator": [
+    "Launch feedback tools",
+    "Acme"
+  ],
+  "utm-builder": [
+    "https://example.com/?existing=1",
+    "newsletter"
+  ],
+  "webpage-to-markdown": [
+    "https://example.com"
+  ],
+  "website-compare": [
+    "https://example.com",
+    "https://screenshotapi.tech"
+  ],
+  "website-down-checker": [
+    "https://example.com"
+  ],
+  "whois-lookup": [
+    "https://example.com"
+  ],
+  "word-counter": [
+    "Makers build useful tools. These tools save time for small teams. Test your launch before sharing it."
+  ],
+  "xml-to-markdown": [
+    "<catalog><product>Acme</product><price>Free</price></catalog>"
+  ]
+}

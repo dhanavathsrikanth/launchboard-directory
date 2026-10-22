@@ -1,0 +1,390 @@
+[
+  {
+    "slug": "broken-link-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nBroken link checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\n\nChecks up to 10 public HTTPS links from one page. This is a sample, not a full-site crawl.\n\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nNote\nFirst 10 public HTTPS links; each destination is validated before fetching.\nChecked\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "bulk-domain-rating",
+    "status": "unavailable",
+    "output": "Free tools / Website checks\nBulk Domain Rating checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\n\nBulk Domain Rating needs an Ahrefs integration. This tool is currently unavailable; no scores are estimated.\n\nDomains (one per line)\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "canonical-url-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nCanonical url checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nFinal URL\nhttps://example.com/\nCanonical\nMatches\nNo\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "dns-lookup",
+    "status": "pass",
+    "output": "Free tools / Website checks\nDns lookup\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nA\nNo records found\nAAAA\nNo records found\nMX\nNo records found\nNS\nNo records found\nTXT\nNo records found\nCNAME\nNo records found\nSOA\nNo records found\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "dofollow-nofollow-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nDofollow nofollow checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "domain-rating",
+    "status": "unavailable",
+    "output": "Free tools / Website checks\nAhrefs Domain Rating checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\n\nLive Domain Rating needs an Ahrefs integration. This tool is currently unavailable; no score is estimated.\n\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "email-auth-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nSPF, DKIM & DMARC checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nDomain\nDKIM selector (optional)\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nMX\nNo records found\nTXT (SPF)\nNo records found\nDMARC\nNo records found\nDKIM selector default\nNo records found\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "geo-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nGEO / AI citation readiness\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nJson Ld\nNo\nNote\nReadiness checks only; no AI citation or search ranking is inferred.\nChecks\nFILE\tSTATUS\tAVAILABLE\n/llms.txt\t404\tNo\n/ai.txt\t404\tNo\n/robots.txt\t404\tNo\n/sitemap.xml\t404\tNo\n/.well-known/mcp.json\t404\tNo\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "heading-analyzer",
+    "status": "pass",
+    "output": "Free tools / Website checks\nHeading analyzer\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nH1Count\n0\nWarnings\nUse exactly one H1.\nHeadings\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "hreflang-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nHreflang checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "ai-txt-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nai.txt generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nWebsite URL\nOrganisation\nContact\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n# AI usage policy draft\n\nSite: https://example.com\nOwner: Acme\n\nPublic pages may be read for discovery and citation. Link to the original source. Do not infer access to private or authenticated content.\n\nContact: Add a contact email before publishing.\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "backlink-value-calculator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nBacklink value calculator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nDomain Rating (0–100)\nEstimated monthly visits\nNofollow\nyes or no; default no\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nRelative Index\n63.4\nNote\nA transparent comparison heuristic; not monetary value or a ranking forecast.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "cookie-policy-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nCookie policy generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\n\nA working outline for review, not a finished cookie policy.\n\nProduct name\nOperator name\nUrl\nContact\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n# cookie policy generator — working outline\n\nService: Acme\nOperator: Acme Ltd\nContact: Add a contact email\n\n## Describe your service\nExplain what people can use and any age or eligibility requirements.\n\n## Information and storage\nList the personal information, cookies, service providers, purposes, and retention periods that actually apply.\n\n## Accounts and user content\nDescribe account access, submission rights, moderation, and deletion.\n\n## Payments\nState the payment, cancellation, refund, and delivery terms you have chosen.\n\n## Contact and changes\nProvide an effective date and a way to ask questions.\n\nThis outline needs the operator’s facts and legal review before publication.\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "csv-to-markdown",
+    "status": "pass",
+    "output": "Free tools / Converters\nCsv to markdown\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPaste your CSV\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n| name | tier |\n| --- | --- |\n| Acme | free |\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "email-signature-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nEmail signature generator\n\nPrepare your input, review a readable result, and copy or download it for your project.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nYour name\nRole\nUrl\nBrand\nContact\nPhone\nLinkedin\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nPlain Text\nAlex Maker\nFounder\nhttps://example.com\nView fetched html\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "faq-schema-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nFAQ schema generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nQuestion on one line, answer below; blank line between pairs\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What is Acme?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"A product for makers.\"\n      }\n    }\n  ]\n}\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "favicon-generator",
+    "status": "pass",
+    "exports": [
+      "Ocean",
+      "Emerald",
+      "Amber",
+      "Violet",
+      "Slate",
+      "Download 16 × 16 PNG ↓",
+      "Download 32 × 32 PNG ↓",
+      "Download 180 × 180 PNG ↓",
+      "Download 512 × 512 PNG ↓"
+    ],
+    "output": "Free tools / Writing & generators\nFavicon generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nMADE ON YOUR DEVICE\nA small icon. A recognisable brand.\n\nEdit the fields to update the preview instantly. PNG exports stay in your browser.\n\nInitials (1–3 characters)\nBrand colour (hex)\nOcean\nEmerald\nAmber\nViolet\nSlate\nRounded corners\nLive preview\n512 × 512 px\nDownload 16 × 16 PNG ↓\nDownload 32 × 32 PNG ↓\nDownload 180 × 180 PNG ↓\nDownload 512 × 512 PNG ↓\n\nUse 32px for browser tabs and 180px for Apple touch icons. Publish these files at your website root.\n\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32.png\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/favicon-180.png\">\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "html-to-markdown",
+    "status": "pass",
+    "output": "Free tools / Converters\nHtml to markdown\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPaste your HTML\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n# Hello\n\nUseful **tools**.\n\n1. First\n2. Second\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "iso-week",
+    "status": "pass",
+    "output": "Free tools / Launch kit\nISO week finder\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nDate (YYYY-MM-DD)\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nWeek\n2026-W43\nDate Range\nOct 19 – Oct 25, 2026\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "json-to-markdown",
+    "status": "pass",
+    "output": "Free tools / Converters\nJson to markdown\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPaste your JSON\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n- **name**: Acme\n- **features**: \n  - **0**: fast\n  - **1**: simple\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "keyword-density",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nKeyword density\n\nPrepare your input, review a readable result, and copy or download it for your project.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nYour text\nFocus keyword (optional)\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nWords\n17\nUnique Terms\n16\nFocus Keyword\ntools\nFocus Hits\n2\nFocus Density\n11.76%\nNote\nCounts use all words, including stopwords; density is descriptive, not a target.\nTop Words\nPHRASE\tCOUNT\tDENSITY\ntools\t2\t11.76%\nmakers\t1\t5.88%\nbuild\t1\t5.88%\nuseful\t1\t5.88%\nthese\t1\t5.88%\nsave\t1\t5.88%\ntime\t1\t5.88%\nfor\t1\t5.88%\nsmall\t1\t5.88%\nteams\t1\t5.88%\ntest\t1\t5.88%\nyour\t1\t5.88%\nlaunch\t1\t5.88%\nbefore\t1\t5.88%\nsharing\t1\t5.88%\nit\t1\t5.88%\nTwo Word Phrases\nPHRASE\tCOUNT\tDENSITY\nmakers build\t1\t6.25%\nbuild useful\t1\t6.25%\nuseful tools\t1\t6.25%\ntools these\t1\t6.25%\nthese tools\t1\t6.25%\ntools save\t1\t6.25%\nsave time\t1\t6.25%\ntime for\t1\t6.25%\nfor small\t1\t6.25%\nsmall teams\t1\t6.25%\nteams test\t1\t6.25%\ntest your\t1\t6.25%\nyour launch\t1\t6.25%\nlaunch before\t1\t6.25%\nbefore sharing\t1\t6.25%\nsharing it\t1\t6.25%\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "keyword-difficulty",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nKeyword difficulty\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nKeyword\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nHeuristic Difficulty\n25\nBand\nSpecific phrase\nNote\nA phrase-specificity heuristic, without search-volume or backlink data.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "keyword-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nKeyword generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nSeed keyword\nAudience\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nQuestions\nwhat is project tracking\nhow does project tracking work\nhow to use project tracking\nis project tracking worth it\nwhy use project tracking\nCommercial\nbest project tracking\nfree project tracking\nproject tracking pricing\nproject tracking review\nproject tracking software\nComparisons\nproject tracking alternatives\nproject tracking vs competitors\nproject tracking comparison\nAudience\nproject tracking for makers\nbest project tracking for makers\nYear\nproject tracking 2026\nbest project tracking 2026\nLong Tail\nhow to get started with project tracking\naffordable project tracking for small teams\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "launch-checklist",
+    "status": "pass",
+    "output": "Free tools / Launch kit\nLaunch checklist\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\n\n0 of 12 complete. Saved on this device.\n\nDefine one specific audience\nWrite a clear product tagline\nCheck the landing page on a phone\nTest sign-up and the first useful action\nPrepare a square product logo\nCapture useful product screenshots\nConfirm pricing and support details\nWrite the maker profile\nSave and review your launch listing\nShare with a relevant audience\nAnswer community questions\nReview visits, clicks, and feedback\nReset checklist\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "llms-txt-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nllms.txt generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPage URLs (one per line)\nSite name\nDescription\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n# Acme\n\n> A concise description of what this site offers.\n\n## Pages\n- [Page](https://example.com/)\n- [Page](https://example.com/docs)\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "mcp-json-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nMCP discovery generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nMCP endpoint URL\nProduct name\nSite\nWebsite URL for documentation\nDescription\nTools\nOne tool per line: name | description\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n{\n  \"mcpServers\": {\n    \"acme\": {\n      \"url\": \"https://example.com/api/mcp\"\n    }\n  }\n}\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "meta-description",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nMeta description\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nMeta description\nPage title\nUrl\nGenerate result ↗\nSearch preview\nhttps://example.com\nAcme — Tools for makers\n\nA useful product that helps makers organise launch ideas and build better tools. Try a focused workspace for your next project.\n\nIllustrative preview. Search engines and social platforms may display a different snippet.\n\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nTitle\nAcme — Tools for makers\nDescription\nA useful product that helps makers organise launch ideas and build better tools. Try a focused workspace for your next project.\nCharacters\n127\nRecommended Range\nWithin 50–160 characters\nPreview\nAcme — Tools for makers\nhttps://example.com\nA useful product that helps makers organise launch ideas and build better tools. Try a focused workspace for your next project.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "og-image-generator",
+    "status": "pass",
+    "exports": [
+      "Ocean",
+      "Emerald",
+      "Amber",
+      "Violet",
+      "Slate",
+      "Download 1200 PNG ↓"
+    ],
+    "output": "Free tools / Writing & generators\nOg image generator\n\nDesign a 1200 × 630 social image with your headline, brand, and accent colour. Everything stays in your browser.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nMADE ON YOUR DEVICE\nMake your shared links stand out.\n\nEdit the fields to update the preview instantly. PNG exports stay in your browser.\n\nHeadline\nBrand\nBrand colour (hex)\nOcean\nEmerald\nAmber\nViolet\nSlate\nLive preview\n1200 × 630 px\nDownload 1200 PNG ↓\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "open-graph",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nOpen graph\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nDescription\nPage title\nImage\nUrl\nGenerate result ↗\nSocial link preview\nhttps://example.com\nAcme\n\nUseful tools for makers\n\nIllustrative preview. Search engines and social platforms may display a different snippet.\n\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n\n<meta property=\"og:title\" content=\"Acme\" />\n<meta property=\"og:description\" content=\"Useful tools for makers\" />\n<meta property=\"og:image\" content=\"https://example.com/og.png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "paste-to-markdown",
+    "status": "pass",
+    "output": "Free tools / Converters\nPaste to markdown\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPaste your PASTE\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nMessy copy\n\n- First item\n- Second item\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "press-kit-generator",
+    "status": "pass",
+    "output": "Free tools / Launch kit\nPress kit generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nProduct description\nProduct name\nUrl\nFounder\nContact\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n# Acme — Press kit\n\n## What it does\nA workspace for product launches.\n\n## Product facts\n- Website: Add your website\n- Founder: Add founder name\n- Contact: Add contact email\n\n## Media\nAdd approved logo and screenshots.\n\n## Founder quote\n“Explain the problem that led you to build this product.”\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "privacy-policy-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nPrivacy policy generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\n\nA working outline for review, not a finished legal policy.\n\nProduct name\nOperator name\nUrl\nContact\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n# privacy policy generator — working outline\n\nService: Acme\nOperator: Acme Ltd\nContact: Add a contact email\n\n## Describe your service\nExplain what people can use and any age or eligibility requirements.\n\n## Information and storage\nList the personal information, cookies, service providers, purposes, and retention periods that actually apply.\n\n## Accounts and user content\nDescribe account access, submission rights, moderation, and deletion.\n\n## Payments\nState the payment, cancellation, refund, and delivery terms you have chosen.\n\n## Contact and changes\nProvide an effective date and a way to ask questions.\n\nThis outline needs the operator’s facts and legal review before publication.\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "qr-code-generator",
+    "status": "pass",
+    "exports": [
+      "Download 512 PNG ↓"
+    ],
+    "output": "Free tools / Writing & generators\nQR code generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nMADE ON YOUR DEVICE\nOne scan to your next customer.\n\nEdit the fields to update the preview instantly. PNG exports stay in your browser.\n\nURL or text\nPNG size\n200 × 200 px\n280 × 280 px\n400 × 400 px\n512 × 512 px\n1024 × 1024 px\nLive preview\n512 × 512 px\nDownload 512 PNG ↓\n\nThe white margin helps scanners read the code. Test the downloaded image with your phone before printing.\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "readability-checker",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nReadability checker\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nYour text\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nWords\n17\nSentences\n3\nEstimated Syllables\n22\nFlesch Reading Ease\n91.6\nGrade Level\n1.9\nNote\nEnglish-language heuristic using estimated syllables.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "reading-time",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nReading time\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nYour text\nWords per minute (default 200)\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nWords\n17\nCharacters\n101\nCharacters Without Spaces\n85\nSentences\n3\nParagraphs\n1\nReading Minutes\n1\nWords Per Minute\n250\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "redirect-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nRedirect generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nSource path\nDestination URL\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n{\n  \"redirects\": [\n    {\n      \"source\": \"/old-page\",\n      \"destination\": \"https://example.com/new-page\",\n      \"permanent\": true\n    }\n  ]\n}\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "robots-txt-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nrobots.txt generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nWebsite origin (https://example.com)\nDisallowed paths (comma-separated)\nSitemap\nFull sitemap URL; defaults to /sitemap.xml\nDelay\nOptional crawl delay in seconds\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nUser-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /private/\n\nSitemap: https://example.com/sitemap.xml\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "serp-preview",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nSerp preview\n\nPreview how your title and description could appear in search. Tighten the copy before you publish.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nMeta description\nPage title\nUrl\nGenerate result ↗\nSearch preview\nhttps://example.com\nAcme — Tools for makers\n\nUseful tools for makers. Organise ideas, review progress, and ship a stronger product launch with Acme.\n\nIllustrative preview. Search engines and social platforms may display a different snippet.\n\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nTitle\nAcme — Tools for makers\nDescription\nUseful tools for makers. Organise ideas, review progress, and ship a stronger product launch with Acme.\nCharacters\n103\nRecommended Range\nWithin 50–160 characters\nPreview\nAcme — Tools for makers\nhttps://example.com\nUseful tools for makers. Organise ideas, review progress, and ship a stronger product launch with Acme.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "show-hn-title-scorer",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nShow HN title scorer\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nYour Show HN title\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nScore\n100\nNote\nAn editorial checklist, without any prediction of votes or ranking.\nChecks\nCHECK\tPASS\nStarts with Show HN:\tPassed\nUnder 80 characters\tPassed\nDescribes a specific thing\tPassed\nAvoids hype words\tPassed\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-analytics",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap analytics\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nSitemap XML or URL list\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nUrls\n2\nAverage Path Depth\n0.5\nHosts\nexample.com\nPrefixes\n/\n1\nPricing\n1\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-compare",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap compare\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nFirst sitemap XML or URL list\nSecond sitemap XML or URL list\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nAdded\nhttps://example.com/about\nRemoved\nhttps://example.com/pricing\nUnchanged\nhttps://example.com/\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-frequency-analyzer",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap frequency analyzer\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nSitemap XML or URL list\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nUrls\n2\nChangefreq\nWeekly\n1\nPriorities\n0.8\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-generator",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nPage URLs (one per line)\nChangefreq\nalways, hourly, daily, weekly, monthly, yearly, or never\nPriority\nOptional number from 0 to 1\nLastmod\nOptional date: YYYY-MM-DD\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://example.com/</loc></url>\n  <url><loc>https://example.com/pricing</loc></url>\n</urlset>\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-index-generator",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap index generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nChild sitemap URLs (one per line)\nLastmod\nOptional date: YYYY-MM-DD\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <sitemap><loc>https://example.com/sitemap-1.xml</loc></sitemap>\n  <sitemap><loc>https://example.com/sitemap-2.xml</loc></sitemap>\n</sitemapindex>\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-link-counter",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap link counter\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nSitemap XML or URL list\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nTotal\n2\nUnique\n2\nDuplicates\n0\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-split-merge",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap split merge\n\nSplit a URL list or sitemap XML into smaller files, or combine lists. Download each XML file and the generated index.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nURL list or sitemap XML\nSecond URL list or sitemap XML (optional)\nMode\nsplit or merge; default split\nChunk Size\nURLs per file: 1–50,000; default 1,000\nBase Url\nPublic directory for child files, such as https://example.com/\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nUrls\n2\nFiles\nsitemap-1.xml\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://example.com/</loc></url>\n  <url><loc>https://example.com/pricing</loc></url>\n</urlset>\nDownload sitemap-1.xml ↓\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-url-extractor",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap url extractor\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nSitemap XML or URL list\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n\nhttps://example.com/\nhttps://example.com/pricing\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-validator",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap validator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nSitemap XML or URL list\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nTotal\n2\nChecks\nCHECK\tPASS\nValid sitemap XML root\tPassed\nWithin 50,000 entries\tPassed\nAt least one entry\tPassed\nValid priority values\tPassed\nValid changefreq values\tPassed\nValid lastmod dates\tPassed\nInvalid URLs\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "slug-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nSlug generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nPage title\nPath prefix (optional)\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nSlug\ncafe-launch-tools\nPath\n/blog/cafe-launch-tools\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "startup-name-generator",
+    "status": "pass",
+    "output": "Free tools / Launch kit\nStartup name generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nCore keyword\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nNAME\tDOMAIN IDEA\tAVAILABILITY\nlaunch\tlaunch.com\tNot checked\nlaunchly\tlaunchly.com\tNot checked\nlaunchkit\tlaunchkit.com\tNot checked\nlaunchbase\tlaunchbase.com\tNot checked\nlaunchlab\tlaunchlab.com\tNot checked\nlaunchnest\tlaunchnest.com\tNot checked\ngetlaunch\tgetlaunch.com\tNot checked\ntrylaunch\ttrylaunch.com\tNot checked\nlaunchflow\tlaunchflow.com\tNot checked\nlaunchpilot\tlaunchpilot.com\tNot checked\nlaunchstack\tlaunchstack.com\tNot checked\nlaunchlane\tlaunchlane.com\tNot checked\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "startup-validation",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nStartup validation\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\n\nProduces an interview and experiment plan. It does not provide an AI validation score.\n\nDescribe your idea and the problem\nAudience\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nIdea\nMakers lose track of useful launch feedback. A shared feedback inbox reduces this work.\nAudience\nIndie software founders\nEvidence Needed\nRecord real observations before assigning a validation score.\nExperiments\nQUESTION\tACTION\nIs the problem frequent?\tInterview five people in your target audience about the last time it happened.\nAre people already trying to solve it?\tAsk what tools, workarounds, time, or money they use today.\nWill they commit?\tShow a concrete prototype and ask for a pilot, purchase, or scheduled trial.\nCan you reach them?\tChoose one channel, run a small experiment, and measure useful conversations.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "tagline-generator",
+    "status": "pass",
+    "output": "Free tools / Launch kit\nTagline generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nProduct idea\nAudience\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nOrganise product feedback for small teams.\nLess busywork. More organise product feedback.\nA simpler way to organise product feedback.\nOrganise product feedback. Built around your day.\nFrom idea to organise product feedback, with fewer steps.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "terms-of-service-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nTerms of service generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\n\nA working outline for review, not finished legal terms.\n\nProduct name\nOperator name\nUrl\nContact\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n# terms of service generator — working outline\n\nService: Acme\nOperator: Acme Ltd\nContact: Add a contact email\n\n## Describe your service\nExplain what people can use and any age or eligibility requirements.\n\n## Information and storage\nList the personal information, cookies, service providers, purposes, and retention periods that actually apply.\n\n## Accounts and user content\nDescribe account access, submission rights, moderation, and deletion.\n\n## Payments\nState the payment, cancellation, refund, and delivery terms you have chosen.\n\n## Contact and changes\nProvide an effective date and a way to ask questions.\n\nThis outline needs the operator’s facts and legal review before publication.\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "title-tag-generator",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nTitle tag generator\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nKeyword / product\nBrand\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nTITLE\tCHARACTERS\tWITHIN60\nLaunch feedback tools | Acme\t28\tYes\nLaunch feedback tools for teams – Acme\t38\tYes\nSimple Launch feedback tools | Acme\t35\tYes\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "utm-builder",
+    "status": "pass",
+    "output": "Free tools / Launch kit\nUTM link builder\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nWebsite URL\nCampaign source\nMedium\nCampaign\nContent\nTerm\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n\nhttps://example.com/?existing=1&utm_source=newsletter&utm_medium=referral&utm_campaign=launch\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "word-counter",
+    "status": "pass",
+    "output": "Free tools / Writing & generators\nWord counter\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nYour text\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nWords\n17\nCharacters\n101\nCharacters Without Spaces\n85\nSentences\n3\nParagraphs\n1\nReading Minutes\n1\nWords Per Minute\n200\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "xml-to-markdown",
+    "status": "pass",
+    "output": "Free tools / Converters\nXml to markdown\n\nA focused utility for your next product launch. Add your content, generate a result, and copy or download it.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPRIVATE BY DESIGN · RUNS ON YOUR DEVICE\nA useful result, without the busywork.\nTry example\nClear\nPaste your XML\nGenerate result ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n- **catalog**\n  - **product**: Acme\n  - **price**: Free\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "http-header-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nHttp header checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nUrl\nhttps://example.com/\nStatus\n200\nResponse Ms\n194\nChecks\nHEADER\tPRESENT\nstrict-transport-security\tNo\ncontent-security-policy\tNo\nx-content-type-options\tNo\nreferrer-policy\tNo\npermissions-policy\tNo\nHeaders\nDate\nThu, 22 Oct 2026 11:58:07 GMT\nContent-type\ntext/html; charset=utf-8\nTransfer-encoding\nchunked\nConnection\nkeep-alive\nServer\ncloudflare\nLast-modified\nWed, 21 Oct 2026 19:59:02 GMT\nAllow\nGET, HEAD\nAccept-ranges\nbytes\nAge\n8887\nCf-cache-status\nHIT\nCf-ray\na4e8541169a95d35-HYD\nAlt-svc\nh3=\":443\"; ma=86400\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "image-alt-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nImage alt checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "indexnow-tester",
+    "status": "pass",
+    "output": "Free tools / Website checks\nIndexnow tester\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\n\nThis checks the public key file only. Sending URLs to search engines is not enabled.\n\nWebsite URL\nIndexNow key\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nUrl\nhttps://example.com/launchboard-audit-key.txt\nStatus\n404\nKey Matches\nNo\nSubmission Enabled\nNo\nNote\nChecks the key file only. No URLs were sent to search engines.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "llms-txt-validator",
+    "status": "pass",
+    "output": "Free tools / Website checks\nLlms txt validator\n\nCheck that llms.txt is reachable and has useful Markdown headings, a summary, sections, and HTTPS links.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nStatus\n404\nScore\n0\nNote\nFile structure checks only; this does not predict citations by AI services.\nView fetched content\nChecks\nCHECK\tPASS\nSuccessful response\tNeeds attention\nMarkdown, not an HTML page\tNeeds attention\nSite heading\tNeeds attention\nSummary blockquote\tNeeds attention\nNamed sections\tNeeds attention\nHTTPS Markdown links\tNeeds attention\nWithin 100 KB\tPassed\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "meta-tags-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nMeta tags checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nTitle\nExample Domain\nCanonical\nMeta\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "redirect-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nRedirect checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nFinal URL\nhttps://example.com/\nStatus\n200\nResponse Ms\n42\nReachable\nYes\nNote\nOne server vantage point. HTTPS redirects only; meta refresh redirects are not followed.\nChain\nURL\tSTATUS\tMS\nhttps://example.com/\t200\t42\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "robots-txt-tester",
+    "status": "pass",
+    "output": "Free tools / Website checks\nrobots.txt tester\n\nRead a site’s crawler rules and test a specific path for the bot you choose.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\nPath to test (default /)\nAgent\nCrawler name, such as Googlebot; default *\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nStatus\n404\nPath\n/\nAgent\n*\nAllowed\nNot available\nMatched Rule\nNot evaluated: robots.txt was unavailable\nNote\nNo successful robots.txt response. Rule results are not authoritative.\nView fetched content\nSitemaps\n\nNo items found for this input.\n\nGroups\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "schema-markup-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nSchema markup checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\n\nNo items found for this input.\n\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "seo-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nOn-page SEO audit\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nWhich page would you like to improve?\nAudit page\n↗\n\nEnter a public HTTPS page. We check the page and its robots.txt.\n\nYOUR PAGE, INSPECTED\nexample.com\nhttps://example.com/ ↗\nHTTP 200\n45\nof 100\nON-PAGE READINESS\nLet’s strengthen the essentials.\n\n6 checks need attention. Start with the fixes below.\n\n5 passed\n6 to improve\n11 checks\n\nEach passed check contributes equally. This is a page checklist, not a ranking prediction.\n\nStart here\nYour next steps\n1\nPage title\n\nWrite a unique title of 30–60 characters, keeping the main topic near the start.\n\nOpen related tool ↗\n2\nMeta description\n\nWrite a description of 120–160 characters with one clear reason to visit.\n\nOpen related tool ↗\n3\nOne main heading\n\nUse one H1 that describes the page; use H2 and H3 for supporting sections.\n\nOpen related tool ↗\n4\nCanonical URL\n\nAdd a canonical link to the preferred version of this page.\n\nOpen related tool ↗\n5\nSocial sharing preview\n\nAdd og:title and an absolute og:image URL so shared links have a useful preview.\n\nOpen related tool ↗\n6\nSitemap discovery\n\nAdd a Sitemap: line with the absolute sitemap URL to robots.txt.\n\nOpen related tool ↗\nAudit checklist\n5 of 11 passed\nAll checks 11\nNeeds attention 6\nPassed 5\n!\nPage title\n14 characters · recommended 30–60.\n+\n!\nMeta description\nNo meta description found.\n+\n!\nOne main heading\n0 H1 headings found.\n+\n!\nCanonical URL\nNo canonical URL found.\n+\n!\nSocial sharing preview\nOpen Graph image is missing.\n+\n!\nSitemap discovery\nNo sitemap reference found (HTTP 404).\n+\n✓\nSecure connection\nThe final page uses HTTPS.\n+\n✓\nPage is reachable\nThe page returned HTTP 200.\n+\n✓\nIndexing directives\nNo noindex directive found in metadata or response headers.\n+\n✓\nMobile viewport\nwidth=device-width,initial-scale=1\n+\n✓\nPage language\nDocument language: en.\n+\nSearch preview\nIllustrative\nexample.com\nExample Domain\n\nAdd a meta description to explain what visitors will find.\n\nSearch engines may rewrite titles and descriptions.\n\nExtracted page details\nChecked 05:28 PM · Single page audit\nCopy report\nDownload JSON ↓\n\nView raw data\n\nDomain Rating is not included. This checks the fetched HTML, not JavaScript-rendered content or site-wide SEO.\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "sitemap-checker",
+    "status": "pass",
+    "output": "Free tools / Sitemaps\nSitemap checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nContent\n<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://screenshotapi.tech/</loc></url></urlset>\nSample Limit\n2000\nFile Limit\n8\nTruncated\nNo\nFiles\nURL\tSTATUS\tENTRIES\nhttps://screenshotapi.tech/sitemap.xml\t200\t1\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "ssl-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nSsl checker\n\nCheck a public website’s verified TLS certificate, issuer, covered names, and expiry date.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nUrl\nhttps://example.com/\nTrusted\nYes\nSubject\nexample.com\nIssuer\nCloudflare TLS Issuing ECC CA 3\nValid From\nSep 26 22:49:11 2026 GMT\nValid To\nDec 25 22:56:35 2026 GMT\nDays Remaining\n64\nSubject Alt Name\nDNS:example.com, DNS:*.example.com\nNote\nTLS certificate validation succeeded.\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "webpage-to-markdown",
+    "status": "pass",
+    "output": "Free tools / Converters\nWebpage to markdown\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "website-compare",
+    "status": "pass",
+    "output": "Free tools / Website checks\nWebsite SEO comparison\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nFirst website\nSecond website\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nNote\nDomain Rating is not included.\nComparison\nWEBSITE\tSCORE\tTITLE\tDESCRIPTION\tH1\tCANONICAL\nhttps://example.com/\t45\tExample Domain\t\t\t\nhttps://screenshotapi.tech/\t73\tScreenshotAPI — Website screenshots for client reports & products\tA screenshot API for developers and web agencies. Full-page images, PDFs, and real capture previews. Start with 50 free credits. Founders Pack: future core updates included and 5,000 non-expiring credits.\tYour next great capture starts with a URL.\thttps://screenshotapi.tech/\nChecks\nCHECK\tFIRST\tSECOND\nSecure connection\tYes\tYes\nPage is reachable\tYes\tYes\nPage title\tNo\tNo\nMeta description\tNo\tNo\nOne main heading\tNo\tYes\nCanonical URL\tNo\tYes\nIndexing directives\tYes\tYes\nSocial sharing preview\tNo\tNo\nMobile viewport\tYes\tYes\nPage language\tYes\tYes\nSitemap discovery\tNo\tYes\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "website-down-checker",
+    "status": "pass",
+    "output": "Free tools / Website checks\nWebsite down checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nFinal URL\nhttps://example.com/\nStatus\n200\nResponse Ms\n131\nReachable\nYes\nNote\nOne server vantage point. HTTPS redirects only; meta refresh redirects are not followed.\nChain\nURL\tSTATUS\tMS\nhttps://example.com/\t200\t131\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "whois-lookup",
+    "status": "pass",
+    "output": "Free tools / Website checks\nWhois lookup\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\nPublic website URL\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\nREADY TO USE\nYour result\nCopy result\nDownload ↓\nDomain\nEXAMPLE.COM\nStatus\nclient delete prohibited\nclient transfer prohibited\nclient update prohibited\nEvents\nEVENT ACTION\tEVENT DATE\nregistration\t1995-08-14T04:00:00Z\nexpiration\t2027-08-13T04:00:00Z\nlast changed\t2026-08-14T08:01:43Z\nlast update of RDAP database\t2026-10-22T11:59:05Z\nNameservers\nELLIOTT.NS.CLOUDFLARE.COM\nHERA.NS.CLOUDFLARE.COM\nView raw data\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  },
+  {
+    "slug": "page-speed-checker",
+    "status": "error",
+    "error": "PageSpeed quota is unavailable. Configure PAGESPEED_API_KEY or use Google PageSpeed Insights.",
+    "output": "Free tools / Website checks\nPage speed checker\n\nInspect a public website and review the result.\n\nASK AI\nChatGPT ↗\nClaude ↗\nPerplexity ↗\nGrok ↗\nPUBLIC WEBSITE INSPECTION\nInspect. Understand. Improve.\nTry example\nClear\n\nUses Google PageSpeed Insights quota. A configured API key may be required. A run can take up to 60 seconds.\n\nPublic website URL\nDevice (mobile or desktop)\n\nChecks public HTTPS destinations. Websites can block automated access. Results describe the HTML or file returned by the server.\n\nRun check ↗\n\nPageSpeed quota is unavailable. Configure PAGESPEED_API_KEY or use Google PageSpeed Insights.\n\nKEEP BUILDING\nAll free tools\nLaunch your product ↗"
+  }
+]

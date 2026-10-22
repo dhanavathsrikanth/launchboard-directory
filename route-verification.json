@@ -1,0 +1,640 @@
+{
+  "at": "2026-10-22T01:07:13.662Z",
+  "results": [
+    {
+      "path": "/categories",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/products",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/products/skylab",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/categories/ai",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/top",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/pricing",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/compare",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/recent",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/week",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/upcoming",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tags",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/platform",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tech",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/compare/skylab-vs-homy",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/country",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/alternatives",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/streaks",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/makers",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/newsletter",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/directories",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/directories/product-hunt",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/directories/leaderboard",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/feeds",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/blog/launch-checklist",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/embed",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/stats",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/affiliates",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/why",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/faq",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/mcp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/cli",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/terms",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/cookies",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/refund-policy",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/ai-txt-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/bulk-domain-rating",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/backlink-value-calculator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/broken-link-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/canonical-url-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/dofollow-nofollow-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/cookie-policy-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/dns-lookup",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/csv-to-markdown",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/email-signature-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/email-auth-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/faq-schema-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/domain-rating",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/heading-analyzer",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/hreflang-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/geo-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/favicon-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/image-alt-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/html-to-markdown",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/indexnow-tester",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/http-header-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/json-to-markdown",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/iso-week",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/keyword-difficulty",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/keyword-density",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/keyword-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/llms-txt-validator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/llms-txt-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/launch-checklist",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/meta-tags-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/og-image-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/meta-description",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/mcp-json-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/paste-to-markdown",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/open-graph",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/page-speed-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/press-kit-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/reading-time",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/qr-code-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/privacy-policy-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/readability-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/redirect-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/robots-txt-tester",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/redirect-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/robots-txt-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/show-hn-title-scorer",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/schema-markup-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/serp-preview",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/seo-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-frequency-analyzer",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-compare",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-analytics",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-index-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-split-merge",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-link-counter",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-validator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/ssl-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/sitemap-url-extractor",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/slug-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/startup-validation",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/startup-name-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/terms-of-service-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/tagline-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/utm-builder",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/webpage-to-markdown",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/website-compare",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/title-tag-generator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/xml-to-markdown",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/website-down-checker",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/word-counter",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/whois-lookup",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/v1",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/v1/leaderboard",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/v1/search?q=AI",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/v1/products/skylab",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/api/mcp",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/api/widget",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/products/rss.xml",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/api/ai",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/blog/rss.xml",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/blog/atom.xml",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/blog/feed.json",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/launches/rss.xml",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/.well-known/mcp.json",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/.well-known/mcp/server-card.json",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/.well-known/api-catalog",
+      "status": 200,
+      "ok": true
+    }
+  ]
+}

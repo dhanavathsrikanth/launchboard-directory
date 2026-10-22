@@ -1,0 +1,605 @@
+[
+  {
+    "slug": "ai-txt-generator",
+    "remote": false,
+    "inputs": [
+      "https://example.com",
+      "Acme"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "backlink-value-calculator",
+    "remote": false,
+    "inputs": [
+      "60",
+      "1000"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "broken-link-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "bulk-domain-rating",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "unavailable"
+  },
+  {
+    "slug": "canonical-url-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "cookie-policy-generator",
+    "remote": false,
+    "inputs": [
+      "Acme",
+      "Acme Ltd"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "csv-to-markdown",
+    "remote": false,
+    "inputs": [
+      "name,tier\nAcme,free"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "dns-lookup",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "dofollow-nofollow-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "domain-rating",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "unavailable"
+  },
+  {
+    "slug": "email-auth-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "email-signature-generator",
+    "remote": false,
+    "inputs": [
+      "Alex Maker",
+      "Founder"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "faq-schema-generator",
+    "remote": false,
+    "inputs": [
+      "What is Acme?\nA product for makers."
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "favicon-generator",
+    "remote": false,
+    "inputs": [],
+    "mode": "asset"
+  },
+  {
+    "slug": "geo-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "heading-analyzer",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "hreflang-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "html-to-markdown",
+    "remote": false,
+    "inputs": [
+      "<h1>Hello</h1><p>Useful <strong>tools</strong>.</p><ol><li>First</li><li>Second</li></ol>"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "http-header-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "image-alt-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "indexnow-tester",
+    "remote": true,
+    "inputs": [
+      "https://example.com",
+      "launchboard-audit-key"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "iso-week",
+    "remote": false,
+    "inputs": [
+      "2026-10-22"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "json-to-markdown",
+    "remote": false,
+    "inputs": [
+      "{\"name\":\"Acme\",\"features\":[\"fast\",\"simple\"]}"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "keyword-density",
+    "remote": false,
+    "inputs": [
+      "Makers build useful tools. These tools save time for small teams. Test your launch before sharing it.",
+      "tools"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "keyword-difficulty",
+    "remote": false,
+    "inputs": [
+      "project tracking for small teams"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "keyword-generator",
+    "remote": false,
+    "inputs": [
+      "project tracking",
+      "makers"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "launch-checklist",
+    "remote": false,
+    "inputs": [],
+    "mode": "checklist"
+  },
+  {
+    "slug": "llms-txt-generator",
+    "remote": false,
+    "inputs": [
+      "https://example.com/\nhttps://example.com/docs",
+      "Acme"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "llms-txt-validator",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "mcp-json-generator",
+    "remote": false,
+    "inputs": [
+      "https://example.com/api/mcp",
+      "Acme"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "meta-description",
+    "remote": false,
+    "inputs": [
+      "A useful product that helps makers organise launch ideas and build better tools. Try a focused workspace for your next project.",
+      "Acme \u2014 Tools for makers"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "meta-tags-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "og-image-generator",
+    "remote": false,
+    "inputs": [],
+    "mode": "asset"
+  },
+  {
+    "slug": "open-graph",
+    "remote": false,
+    "inputs": [
+      "Useful tools for makers",
+      "Acme"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "page-speed-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com",
+      "mobile"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "paste-to-markdown",
+    "remote": false,
+    "inputs": [
+      "Messy copy\n\n\u2022 First item\n\u2022 Second item"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "press-kit-generator",
+    "remote": false,
+    "inputs": [
+      "A workspace for product launches.",
+      "Acme"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "privacy-policy-generator",
+    "remote": false,
+    "inputs": [
+      "Acme",
+      "Acme Ltd"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "qr-code-generator",
+    "remote": false,
+    "inputs": [],
+    "mode": "asset"
+  },
+  {
+    "slug": "readability-checker",
+    "remote": false,
+    "inputs": [
+      "Makers build useful tools. These tools save time for small teams. Test your launch before sharing it."
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "reading-time",
+    "remote": false,
+    "inputs": [
+      "Makers build useful tools. These tools save time for small teams. Test your launch before sharing it.",
+      "250"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "redirect-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "redirect-generator",
+    "remote": false,
+    "inputs": [
+      "/old-page",
+      "https://example.com/new-page"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "robots-txt-generator",
+    "remote": false,
+    "inputs": [
+      "https://example.com",
+      "/admin/\n/private/"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "robots-txt-tester",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "schema-markup-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "seo-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "serp-preview",
+    "remote": false,
+    "inputs": [
+      "Useful tools for makers. Organise ideas, review progress, and ship a stronger product launch with Acme.",
+      "Acme \u2014 Tools for makers"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "show-hn-title-scorer",
+    "remote": false,
+    "inputs": [
+      "Show HN: A small tool for tracking project ideas"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-analytics",
+    "remote": false,
+    "inputs": [
+      "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-checker",
+    "remote": true,
+    "inputs": [
+      "https://screenshotapi.tech/sitemap.xml"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-compare",
+    "remote": false,
+    "inputs": [
+      "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>",
+      "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/about</loc></url></urlset>"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-frequency-analyzer",
+    "remote": false,
+    "inputs": [
+      "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-generator",
+    "remote": false,
+    "inputs": [
+      "https://example.com/\nhttps://example.com/pricing"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-index-generator",
+    "remote": false,
+    "inputs": [
+      "https://example.com/sitemap-1.xml\nhttps://example.com/sitemap-2.xml"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-link-counter",
+    "remote": false,
+    "inputs": [
+      "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-split-merge",
+    "remote": false,
+    "inputs": [
+      "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>",
+      ""
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-url-extractor",
+    "remote": false,
+    "inputs": [
+      "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "sitemap-validator",
+    "remote": false,
+    "inputs": [
+      "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://example.com/pricing</loc></url></urlset>"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "slug-generator",
+    "remote": false,
+    "inputs": [
+      "Caf\u00e9 launch tools",
+      "blog"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "ssl-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "startup-name-generator",
+    "remote": false,
+    "inputs": [
+      "launch"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "startup-validation",
+    "remote": false,
+    "inputs": [
+      "Makers lose track of useful launch feedback. A shared feedback inbox reduces this work.",
+      "Indie software founders"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "tagline-generator",
+    "remote": false,
+    "inputs": [
+      "Organise product feedback",
+      "small teams"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "terms-of-service-generator",
+    "remote": false,
+    "inputs": [
+      "Acme",
+      "Acme Ltd"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "title-tag-generator",
+    "remote": false,
+    "inputs": [
+      "Launch feedback tools",
+      "Acme"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "utm-builder",
+    "remote": false,
+    "inputs": [
+      "https://example.com/?existing=1",
+      "newsletter"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "webpage-to-markdown",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "website-compare",
+    "remote": true,
+    "inputs": [
+      "https://example.com",
+      "https://screenshotapi.tech"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "website-down-checker",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "whois-lookup",
+    "remote": true,
+    "inputs": [
+      "https://example.com"
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "word-counter",
+    "remote": false,
+    "inputs": [
+      "Makers build useful tools. These tools save time for small teams. Test your launch before sharing it."
+    ],
+    "mode": "run"
+  },
+  {
+    "slug": "xml-to-markdown",
+    "remote": false,
+    "inputs": [
+      "<catalog><product>Acme</product><price>Free</price></catalog>"
+    ],
+    "mode": "run"
+  }
+]
