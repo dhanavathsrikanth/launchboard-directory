@@ -1,3 +1,4 @@
+import { PageBreadcrumbs } from '@/components/PageBreadcrumbs';
 import {pageMetadata} from '@/lib/seo';
 import type { Metadata } from 'next';
 import { SITE } from '@/lib/site';

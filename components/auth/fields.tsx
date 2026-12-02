@@ -1,3 +1,5 @@
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
 import type { ReactNode } from 'react';
 
 /** Input with a leading icon, matching the reference field height and shadow. */
@@ -26,14 +28,14 @@ export function AuthField({
 }) {
   return (
     <div>
-      <label htmlFor={id} className="sr-only">
+      <Label htmlFor={id} className="sr-only">
         {label}
-      </label>
+      </Label>
       <div className="relative flex items-center">
         <span className="pointer-events-none absolute left-3 flex items-center text-gray-400">
           {icon}
         </span>
-        <input
+        <Input
           id={id}
           name={name}
           type={type}

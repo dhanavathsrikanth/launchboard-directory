@@ -8,9 +8,11 @@ import {
   or,
   sql as raw,
 } from 'drizzle-orm';
+import {cache} from 'react';
 import { db } from './index';
 import { categories, launches, productCategories, products, reviews, votes } from './schema';
 import type { PricingType } from '@/lib/site';
+import { ensureWeekFinalized, isWeekClosed } from '@/lib/launch-snapshots';
 
 /* -------------------------------------------------------------------------- */
 /* View models                                                                 */
@@ -35,6 +37,10 @@ export type BoardProduct = {
   hasVoted: boolean;
   launchWeek: string;
   rank: number;
+  rankFinalized?: boolean;
+  createdAt?:Date;
+  updatedAt?:Date;
+  publishedAt?:Date;
 };
 
 export type ProductDetail = BoardProduct & {
@@ -154,6 +160,7 @@ export async function getBoard(
   week: number,
   userId?: string | null,
 ): Promise<BoardProduct[]> {
+  await ensureWeekFinalized(year, week);
   const rows = await db
     .select({
       id: products.id,
@@ -166,6 +173,7 @@ export async function getBoard(
       pricingType: products.pricingType,
       premiumListing: launches.premium,
       upvotes: launchUpvotes,
+      finalRank: launches.finalRank,
       reviewCount,
       reviewRatingAvg: reviewRating,
       hasVoted: votedFlag(userId),
@@ -179,14 +187,16 @@ export async function getBoard(
         eq(products.status, 'approved'),
       ),
     )
-    .orderBy(desc(launches.premium), desc(launchUpvotes), asc(products.name));
+    .orderBy(asc(raw<number>`coalesce(${launches.finalRank}, 999999)`), desc(launches.premium), desc(launchUpvotes), asc(products.name));
 
   const withCategories = await attachCategories(rows);
 
   return withCategories.map((row, i) => ({
     ...row,
+    logoUrl:row.logoUrl.startsWith('data:')?'/api/product-logo/'+row.slug:row.logoUrl,
     launchWeek: weekKey(year, week),
-    rank: i + 1,
+    rank: row.finalRank ?? i + 1,
+    rankFinalized: row.finalRank !== null,
   }));
 }
 
@@ -228,6 +238,10 @@ type ListOptions = {
   pricing?: string;
   platform?: string;
   period?: string;
+  offset?:number;
+  upcoming?:boolean;
+  makerId?:string;
+  taxonomy?:{key:string;value:string};
 };
 
 export async function listProducts({
@@ -235,9 +249,12 @@ export async function listProducts({
   category,
   userId,
   limit = 200,
-  sort, pricing, platform, period,
+  sort, pricing, platform, period,offset=0,makerId,taxonomy,upcoming,
 }: ListOptions = {}): Promise<BoardProduct[]> {
   const filters = [eq(products.status, 'approved')];
+  if(upcoming)filters.push(raw`exists(select 1 from launches l where l.product_id="products".id and (l.year*100+l.week)>(extract(isoyear from now())::int*100+extract(week from now())::int))`);
+  if(makerId)filters.push(eq(products.makerId,makerId));
+  if(taxonomy&&['tags','tech','platforms','alternatives'].includes(taxonomy.key))filters.push(raw`exists(select 1 from product_details d where d.product_id="products".id and (d.data->${taxonomy.key}) ? ${taxonomy.value})`);
   if (pricing && ['free','freemium','paid','open_source'].includes(pricing)) filters.push(raw`"products".pricing_type::text = ${pricing}`);
   if (platform) filters.push(raw`exists(select 1 from product_details d where d.product_id="products".id and d.data->'platforms' ? ${platform})`);
   const days = ({today:1,week:7,month:30,quarter:90,year:365} as Record<string,number>)[period??''];
@@ -286,24 +303,27 @@ export async function listProducts({
         select 1 from ${votes} v join ${launches} l on l.id = v.launch_id
         where l.product_id = "products"."id" and v.user_id = ${userId ?? null}
       )`,
+      createdAt: products.createdAt,
+      updatedAt: products.updatedAt,
       latestYear: raw<number>`coalesce((select l.year from ${launches} l where l.product_id = "products"."id" order by l.year desc, l.week desc limit 1), 0)`,
       latestWeek: raw<number>`coalesce((select l.week from ${launches} l where l.product_id = "products"."id" order by l.year desc, l.week desc limit 1), 0)`,
     })
     .from(products)
     .where(and(...filters))
     .orderBy(...(sort==='newest'?[desc(products.createdAt)]:sort==='oldest'?[asc(products.createdAt)]:sort==='az'?[asc(products.name)]:sort==='za'?[desc(products.name)]:[desc(liveUpvotes),asc(products.name)]))
-    .limit(limit);
+    .limit(limit).offset(Math.max(0,offset));
 
   const withCategories = await attachCategories(rows);
 
   return withCategories.map((row, i) => ({
     ...row,
+    logoUrl:row.logoUrl.startsWith('data:')?'/api/product-logo/'+row.slug:row.logoUrl,
     launchWeek: weekKey(row.latestYear, row.latestWeek),
     rank: i + 1,
   }));
 }
 
-export async function getProductBySlug(
+export const getProductBySlug=cache(async function getProductBySlug(
   slug: string,
   userId?: string | null,
 ): Promise<ProductDetail | null> {
@@ -320,6 +340,8 @@ export async function getProductBySlug(
       makerId: products.makerId,
       makerName: products.makerName,
       createdAt: products.createdAt,
+      updatedAt: products.updatedAt,
+      publishedAt:raw<Date>`coalesce((select min(created_at) from launches where product_id="products".id),"products".created_at)`,
       launchId: raw<string | null>`(select l.id from ${launches} l where l.product_id = "products"."id" order by l.year desc, l.week desc limit 1)`,
       premiumListing: raw<boolean>`coalesce((select l.premium from ${launches} l where l.product_id = "products"."id" order by l.year desc, l.week desc limit 1), false)`,
       upvotes: liveUpvotes,
@@ -343,18 +365,33 @@ export async function getProductBySlug(
 
   // Rank inside its own launch week, so "Rank #4" matches the board the product appears on.
   let rank = 1;
+  let rankFinalized = false;
   if (row.latestYear) {
-    const board = await getBoard(row.latestYear, row.latestWeek);
-    const index = board.findIndex((p) => p.id === row.id);
-    if (index >= 0) rank = index + 1;
+    if (isWeekClosed(row.latestYear, row.latestWeek)) {
+      await ensureWeekFinalized(row.latestYear, row.latestWeek);
+    }
+    const position=await db.select({
+      finalRank: raw<number | null>`(select l.final_rank from launches l where l.product_id=${row.id}::uuid and l.year=${row.latestYear} and l.week=${row.latestWeek} limit 1)`,
+      rank:raw<number>`(select position::int from (
+      select l.product_id,row_number() over(order by l.premium desc,l.seed_upvotes+(select count(*) from votes where launch_id=l.id) desc,p.name asc) as position
+      from launches l join products p on p.id=l.product_id where l.year=${row.latestYear} and l.week=${row.latestWeek} and p.status='approved'
+    ) ranked where product_id=${row.id}::uuid)`}).from(products).limit(1);
+    if (position[0]?.finalRank) {
+      rank = Number(position[0].finalRank);
+      rankFinalized = true;
+    } else {
+      rank = position[0]?.rank ?? 1;
+    }
   }
 
   return {
     ...withRank,
+    publishedAt:new Date(row.publishedAt),
     rank,
+    rankFinalized,
     launchWeek: weekKey(row.latestYear, row.latestWeek),
   };
-}
+});
 
 export async function getRelatedProducts(
   productId: string,
@@ -394,6 +431,7 @@ export async function getRelatedProducts(
   const withCategories = await attachCategories(rows);
   return withCategories.map((row, i) => ({
     ...row,
+    logoUrl:row.logoUrl.startsWith('data:')?'/api/product-logo/'+row.slug:row.logoUrl,
     launchWeek: '',
     rank: i + 1,
   }));
@@ -438,6 +476,8 @@ export async function getCategoryBySlug(slug: string) {
 export async function getReviews(
   productId: string,
   userId?: string | null,
+  offset=0,
+  limit=50,
 ): Promise<ReviewView[]> {
   const rows = await db
     .select({
@@ -451,7 +491,7 @@ export async function getReviews(
     .from(reviews)
     .where(and(eq(reviews.productId, productId), eq(reviews.status, 'visible')))
     .orderBy(desc(reviews.createdAt))
-    .limit(50);
+    .limit(limit).offset(Math.max(0,offset));
 
   return rows.map((row) => ({ ...row, isMine: Boolean(userId) && row.userId === userId }));
 }
@@ -465,7 +505,7 @@ export type MakerProduct = {
   slug: string;
   name: string;
   tagline: string;
-  status: 'draft' | 'pending' | 'approved' | 'rejected';
+  status: 'draft' | 'pending' | 'approved' | 'rejected' | 'changes_requested';
   logoUrl: string;
   upvotes: number;
   reviewCount: number;
@@ -480,7 +520,7 @@ export async function getMakerProducts(userId: string): Promise<MakerProduct[]> 
       slug: products.slug,
       name: products.name,
       tagline: products.tagline,
-      status: products.status,
+      status: raw<MakerProduct['status']>`case when "products".status='approved' then coalesce((select d.data->'pendingRevision'->>'status' from product_details d where d.product_id="products".id),'approved') else "products".status::text end`,
       logoUrl: sqlCoalesce(products.logoUrl),
       createdAt: products.createdAt,
       upvotes: liveUpvotes,
@@ -532,6 +572,7 @@ export async function getPendingProducts(): Promise<MakerProduct[]> {
 
   return rows.map((row) => ({
     ...row,
+    logoUrl:row.logoUrl.startsWith('data:')?'/api/product-logo/'+row.slug:row.logoUrl,
     launchWeek: '',
   })) as (MakerProduct & { makerName: string | null; website: string })[];
 }

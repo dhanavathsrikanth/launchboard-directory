@@ -1,3 +1,4 @@
+import {getSubmissionVersion} from '@/lib/product-revisions';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
@@ -9,6 +10,8 @@ import { getProductById, getCategories } from '@/lib/db/queries';
 import { sql } from '@/lib/db';
 import { SITE } from '@/lib/site';
 import { getExtra } from '@/lib/directory-data';
+import { getLaunchWeekOptions } from '@/lib/db/launch-capacity';
+import { getReadinessAudit } from '@/lib/agent-telemetry-db';
 
 export const dynamic = 'force-dynamic';
 
@@ -23,8 +26,9 @@ export default async function EditProductPage({ params }: { params: Promise<{ id
   const user = await getCurrentUser();
   if (!user) redirect(`/auth/sign-in?next=/dashboard/products/${id}/edit`);
 
-  const product = await getProductById(id);
-  if (!product) notFound();
+  const submission=await getSubmissionVersion(id);
+  if (!submission) notFound();
+  const {product}=submission;
   if (product.makerId !== user.id) {
     redirect('/dashboard');
   }
@@ -45,11 +49,12 @@ export default async function EditProductPage({ params }: { params: Promise<{ id
         Status: <span className="font-medium">{product.status}</span>
       </p>
 
-      <div className="mt-6 rounded-2xl border border-gray-200 bg-white/70 p-5 sm:p-7">
+      {submission.published.status==='approved'&&<p className="mt-4 text-sm text-slate-600">Your approved listing stays live while updates are reviewed.</p>}<div className="mt-6 rounded-2xl border border-gray-200 bg-white/70 p-5 sm:p-7">
         <ProductForm
+          launchWeeks={submission.published.status==='approved'?[]:await getLaunchWeekOptions()}
           categories={await getCategories(true)}
-          selectedCategoryIds={(await sql`select category_id from product_categories where product_id=${product.id}`).map(r=>String(r.category_id))}
-          extra={await getExtra(product.id)}
+          selectedCategoryIds={submission.categoryIds}
+          extra={submission.extra}
           action={updateProduct}
           mode="edit"
           product={{
@@ -65,7 +70,7 @@ export default async function EditProductPage({ params }: { params: Promise<{ id
         />
       </div>
 
-      {product.status==='approved'&&<ListingBadge name={product.name} slug={product.slug} origin={SITE.url} website={product.website}/>}
+      {product.status==='approved'&&<ListingBadge name={product.name} slug={product.slug} origin={SITE.url} website={product.website} readinessScore={(await getReadinessAudit(product.id))?.totalScore ?? null}/>}
       <form
         action={deleteProduct}
         className="mt-6 rounded-2xl border border-red-200 bg-red-50/60 p-5 sm:p-7"

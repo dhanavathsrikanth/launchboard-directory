@@ -1,4 +1,6 @@
 'use client';
+import { Input } from '@/components/ui/input';
+import { Button } from '@/components/ui/button';
 import {useState} from 'react';
 import Link from 'next/link';
 import {runRemoteTool} from '@/lib/actions/tools';
@@ -14,7 +16,7 @@ export function SeoWorkbench(){
  return <div className="seo-workbench">
   <form className="seo-entry" onSubmit={run} aria-busy={pending}>
    <label htmlFor="seo-url">Which page would you like to improve?</label>
-   <div className="seo-input-row"><input id="seo-url" value={input} onChange={e=>setInput(e.target.value)} required maxLength={8000} placeholder="yourwebsite.com" autoCapitalize="none" autoCorrect="off" spellCheck={false}/><button className="button-primary" disabled={pending}>{pending?'Auditing…':'Audit page'} <span aria-hidden="true">↗</span></button></div>
+   <div className="seo-input-row"><Input id="seo-url" value={input} onChange={e=>setInput(e.target.value)} required maxLength={8000} placeholder="yourwebsite.com" autoCapitalize="none" autoCorrect="off" spellCheck={false}/><Button className="button-primary" disabled={pending}>{pending?'Auditing…':'Audit page'} <span aria-hidden="true">↗</span></Button></div>
    <p>Enter a public HTTPS page. We check the page and its robots.txt.</p>
    {pending&&<p role="status" className="seo-loading">Reading your page and checking its search essentials…</p>}
    {error&&<p className="form-error" role="alert">{error}</p>}
@@ -26,11 +28,11 @@ export function SeoWorkbench(){
    <p className="seo-score-note">Each passed check contributes equally. This is a page checklist, not a ranking prediction.</p>
    {issues.length>0&&<div className="seo-priorities"><div className="seo-section-title"><h3>Start here</h3><span>Your next steps</span></div>{issues.map((item,i)=><div className="seo-action" key={item.id}><span className="seo-action-number">{i+1}</span><div><h4>{item.name}</h4><p>{item.fix}</p>{item.tool&&<Link href={'/tools/'+item.tool}>Open related tool ↗</Link>}</div></div>)}</div>}
    <div className="seo-section-title"><h3>Audit checklist</h3><span>{passed.length} of {report.checks.length} passed</span></div>
-   <div className="seo-filters" role="group" aria-label="Filter audit checks">{[['all','All checks',report.checks.length],['issues','Needs attention',issues.length],['passed','Passed',passed.length]].map(([value,label,count])=><button key={value} aria-pressed={filter===value} onClick={()=>setFilter(String(value))}>{label} <span>{count}</span></button>)}</div>
+   <div className="seo-filters" role="group" aria-label="Filter audit checks">{[['all','All checks',report.checks.length],['issues','Needs attention',issues.length],['passed','Passed',passed.length]].map(([value,label,count])=><Button variant="ghost" key={value} aria-pressed={filter===value} onClick={()=>setFilter(String(value))}>{label} <span>{count}</span></Button>)}</div>
    <div className="seo-checks">{checks.length?checks.map(item=><details className={'seo-check '+(item.pass?'is-passed':'is-issue')} key={item.id}><summary><span className="seo-check-icon" aria-label={item.pass?'Passed':'Needs attention'}>{item.pass?'✓':'!'}</span><span><strong>{item.name}</strong><small>{item.detail}</small></span><span className="seo-expand" aria-hidden="true">+</span></summary><p>{item.pass?'This check passed for the fetched page.':item.fix}{item.id==='sitemap'?' This checks for a reference in robots.txt; it does not validate the sitemap.':''}</p></details>):<p className="seo-no-issues">No checks in this view.</p>}</div>
    <div className="seo-preview"><div className="seo-section-title"><h3>Search preview</h3><span>Illustrative</span></div><div className="seo-search-result"><span>{new URL(report.url).hostname}</span><h4>{report.title||'Your page is missing a title'}</h4><p>{report.description||'Add a meta description to explain what visitors will find.'}</p></div><p className="seo-score-note">Search engines may rewrite titles and descriptions.</p></div>
    <details className="seo-page-details"><summary>Extracted page details</summary><dl><dt>Title</dt><dd>{report.title||'Not found'}</dd><dt>Meta description</dt><dd>{report.description||'Not found'}</dd><dt>H1 headings</dt><dd>{report.h1.join(' · ')||'Not found'}</dd><dt>Canonical URL</dt><dd>{report.canonical||'Not found'}</dd></dl></details>
-   <div className="seo-report-footer"><span>Checked {new Date(report.checkedAt).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})} · Single page audit</span><div><button className="button-secondary" onClick={copy}>Copy report</button><button className="button-secondary" onClick={download}>Download JSON ↓</button></div></div><p className="seo-notice" role="status">{notice}</p>
+   <div className="seo-report-footer"><span>Checked {new Date(report.checkedAt).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})} · Single page audit</span><div><Button variant="outline" className="button-secondary" onClick={copy}>Copy report</Button><Button variant="outline" className="button-secondary" onClick={download}>Download JSON ↓</Button></div></div><p className="seo-notice" role="status">{notice}</p>
    <details className="seo-page-details"><summary>View raw data</summary><pre className="code-block">{JSON.stringify(report,null,2)}</pre></details>
    <p className="seo-score-note">Domain Rating is not included. This checks the fetched HTML, not JavaScript-rendered content or site-wide SEO.</p>
   </section>}

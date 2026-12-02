@@ -17,11 +17,9 @@ export function isoWeek(date: Date): Week {
 
 /** Monday 00:00 UTC of the given ISO week. */
 export function weekStart({ year, week }: Week): Date {
-  const simple = new Date(Date.UTC(year, 0, 1 + (week - 1) * 7));
-  const dayNum = simple.getUTCDay() || 7;
-  simple.setUTCDate(simple.getUTCDate() + 4 - dayNum);
-  const monday = new Date(simple);
-  monday.setUTCDate(monday.getUTCDate() - ((monday.getUTCDay() || 7) - 1));
+  // January 4 always belongs to ISO week 1; January 1 may be in last year.
+  const monday = new Date(Date.UTC(year, 0, 4));
+  monday.setUTCDate(monday.getUTCDate() - ((monday.getUTCDay() || 7) - 1) + (week - 1) * 7);
   return monday;
 }
 
@@ -67,4 +65,9 @@ export function weekRange(week: Week): string {
     timeZone: 'UTC',
   });
   return `${fmt.format(start)} – ${fmt.format(end)}, ${end.getUTCFullYear()}`;
+}
+
+export function isWeekClosed(year: number, week: number, now = new Date()): boolean {
+  if (!year || !week) return false;
+  return weekStart(shiftWeek({ year, week }, 1)).getTime() <= now.getTime();
 }

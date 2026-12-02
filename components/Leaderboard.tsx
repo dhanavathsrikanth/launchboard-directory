@@ -1,3 +1,4 @@
+import { EmptyState } from '@/components/DirectoryUI';
 import Link from 'next/link';
 import { ProductRow } from './ProductRow';
 import { WeekTabs } from './WeekTabs';
@@ -59,6 +60,8 @@ export function Leaderboard({
               product={product}
               rank={i + 1}
               isAuthed={isAuthed}
+              surface="weekly_board"
+              context={`${week.year}-w${week.week}`}
             />
           ))
         )}

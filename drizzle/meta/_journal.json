@@ -22,6 +22,62 @@
       "when": 1792624492795,
       "tag": "0002_dazzling_maria_hill",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1792724715102,
+      "tag": "0003_discussion_threads",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1792726129986,
+      "tag": "0004_discussion_image_order",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1792863178950,
+      "tag": "0005_review_notifications",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796212451231,
+      "tag": "0006_ai_visibility",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796213942161,
+      "tag": "0007_surface_attribution",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796215007178,
+      "tag": "0008_rank_snapshots",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796215821152,
+      "tag": "0009_directory_fulfillment",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796217591960,
+      "tag": "0010_maker_webhooks_digest",
+      "breakpoints": true
     }
   ]
 }

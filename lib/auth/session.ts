@@ -1,5 +1,6 @@
 import { cache } from 'react';
 import { auth } from './server';
+import { adminEmails } from './admin-emails';
 
 export type SessionUser = {
   id: string;
@@ -10,13 +11,6 @@ export type SessionUser = {
 };
 
 /** Admins are granted by role on the auth user, or by email allowlist. */
-function adminEmails(): string[] {
-  return (process.env.ADMIN_EMAILS ?? '')
-    .split(',')
-    .map((value) => value.trim().toLowerCase())
-    .filter(Boolean);
-}
-
 export function isAdmin(user: SessionUser | null | undefined): boolean {
   if (!user) return false;
   if (user.role === 'admin') return true;

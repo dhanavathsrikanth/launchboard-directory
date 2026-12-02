@@ -1,4 +1,5 @@
 'use client';
+import { Button } from '@/components/ui/button';
 
 import { useActionState } from 'react';
 import Link from 'next/link';
@@ -53,14 +54,14 @@ export function SignUpForm({ next }: { next: string }) {
         </p>
       ) : null}
 
-      <button
+      <Button
         type="submit"
         disabled={pending}
         className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-gray-900 px-4 text-sm font-medium text-gray-50 shadow-[0_1px_2px_rgba(0,0,0,0.1)] transition-colors hover:bg-gray-800 hover:ring-4 hover:ring-gray-200 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
       >
         {pending ? 'Creating account…' : 'Create account'}
         {pending ? null : <ArrowRightIcon />}
-      </button>
+      </Button>
 
       <p className="text-center text-sm text-gray-500">
         Already have an account?{' '}

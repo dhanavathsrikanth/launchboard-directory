@@ -1,8 +1,10 @@
 import Link from 'next/link';
-import {LISTING_LINK_REL} from '@/lib/seo';
+import { ArrowRightLeft, ArrowUpRight } from 'lucide-react';
+import { LISTING_LINK_REL } from '@/lib/seo';
 import { Icon } from './Icons';
 import { VoteButton } from './VoteButton';
-import { slugifyCategory } from '@/lib/site';
+import { PRICING_LABEL, PRICING_STYLE, slugifyCategory } from '@/lib/site';
+import type { DiscoverySurface } from '@/lib/attribution';
 import type { BoardProduct } from '@/lib/db/queries';
 
 /**
@@ -24,10 +26,14 @@ export function ProductRow({
   product,
   rank,
   isAuthed = false,
+  surface,
+  context,
 }: {
   product: BoardProduct;
   rank: number;
   isAuthed?: boolean;
+  surface?: DiscoverySurface;
+  context?: string;
 }) {
   const podium = product.premiumListing ? PODIUM[rank] : undefined;
   const verified = Boolean(product.premiumListing);
@@ -101,9 +107,13 @@ export function ProductRow({
                 rel={LISTING_LINK_REL}
                 data-track="website"
                 data-product-slug={product.slug}
-                className="hover:underline"
+                data-surface={surface}
+                data-context={context}
+                title={`Visit ${product.name} website`}
+                className="inline-flex max-w-full items-center gap-1 hover:underline"
               >
-                {product.name}
+                <span className="truncate">{product.name}</span>
+                <ArrowUpRight className="h-3 w-3 shrink-0 text-gray-400" aria-hidden="true" />
               </a>
             </h2>
             {verified ? <Icon name="verified" className="h-4 w-4 shrink-0 text-yellow-500" /> : null}
@@ -115,7 +125,7 @@ export function ProductRow({
             </p>
           </Link>
 
-          <div className="mt-1.5 flex min-w-0 flex-nowrap items-center gap-2.5 text-xs font-medium text-gray-500">
+          <div className="mt-1.5 flex min-w-0 flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-medium text-gray-500">
             {hasRating ? (
               <Link
                 href={`/products/${product.slug}/reviews`}
@@ -135,6 +145,13 @@ export function ProductRow({
               </Link>
             )}
 
+            <Link
+              href={`/products?pricing=${product.pricingType}`}
+              className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold ring-1 ring-inset ${PRICING_STYLE[product.pricingType]}`}
+            >
+              {PRICING_LABEL[product.pricingType]}
+            </Link>
+
             {product.categories.length ? (
               <span className="flex min-w-0 shrink items-center gap-1">
                 <Icon name="tag" className="h-4 w-4 shrink-0" />
@@ -153,11 +170,20 @@ export function ProductRow({
                 </span>
               </span>
             ) : null}
+
+            <Link
+              href={`/compare?a=${encodeURIComponent(product.slug)}`}
+              className="hidden shrink-0 items-center gap-1 text-[11px] text-gray-400 transition-colors hover:text-gray-700 sm:inline-flex"
+            >
+              <ArrowRightLeft className="h-3 w-3 shrink-0" aria-hidden="true" />
+              Compare
+            </Link>
           </div>
         </div>
 
         <div className="ml-3 shrink-0">
           <VoteButton
+            launchWeek={product.launchWeek}
             launchId={product.launchId}
             initial={product.upvotes}
             hasVoted={product.hasVoted}

@@ -1,0 +1,2054 @@
+{
+  "base": "http://localhost:3003",
+  "startedAt": "2026-10-25T01:33:44.310Z",
+  "updatedAt": "2026-10-25T01:34:34.291Z",
+  "total": 227,
+  "checked": 227,
+  "failures": 0,
+  "checks": "HTTP status, rendered h1/main, error overlay. This is not a visual audit.",
+  "results": [
+    {
+      "path": "/",
+      "status": 200,
+      "heading": "Launchboard — Launch your product. Rank on Google &amp; AI.",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 15205
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "heading": "About Launchboard",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5952
+    },
+    {
+      "path": "/affiliates",
+      "status": 200,
+      "heading": "Partner with Launchboard",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 31119
+    },
+    {
+      "path": "/alternatives",
+      "status": 200,
+      "heading": "Alternatives",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4055
+    },
+    {
+      "path": "/alternatives/product-hunt",
+      "status": 200,
+      "heading": "Product Hunt alternatives",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2292
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "heading": "The maker journal",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2621
+    },
+    {
+      "path": "/blog/ai-readable-product-listings",
+      "status": 200,
+      "heading": "Make your product listing useful to AI assistants",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3327
+    },
+    {
+      "path": "/blog/best-product-hunt-alternatives-2026",
+      "status": 200,
+      "heading": "Product Hunt alternatives: compare startup launch channels",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5404
+    },
+    {
+      "path": "/blog/best-saas-directories-2026",
+      "status": 200,
+      "heading": "A directory submission plan for SaaS founders",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4353
+    },
+    {
+      "path": "/blog/choosing-startup-directories",
+      "status": 200,
+      "heading": "How to choose startup directories for your product",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3729
+    },
+    {
+      "path": "/blog/launch-checklist",
+      "status": 200,
+      "heading": "A practical checklist for your next product launch",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2854
+    },
+    {
+      "path": "/blog/writing-a-product-page",
+      "status": 200,
+      "heading": "Write a product page people can understand",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6544
+    },
+    {
+      "path": "/categories",
+      "status": 200,
+      "heading": "Categories",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10697
+    },
+    {
+      "path": "/categories/advertising",
+      "status": 200,
+      "heading": "Advertising software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 27516
+    },
+    {
+      "path": "/categories/ai",
+      "status": 200,
+      "heading": "AI software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 26107
+    },
+    {
+      "path": "/categories/analytics-tool",
+      "status": 200,
+      "heading": "Analytics Tool software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 26084
+    },
+    {
+      "path": "/categories/devtool",
+      "status": 200,
+      "heading": "DevTool software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 20944
+    },
+    {
+      "path": "/categories/email",
+      "status": 200,
+      "heading": "Email software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 18184
+    },
+    {
+      "path": "/categories/entertainment",
+      "status": 200,
+      "heading": "Entertainment software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 16595
+    },
+    {
+      "path": "/categories/hiring",
+      "status": 200,
+      "heading": "Hiring software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 33924
+    },
+    {
+      "path": "/categories/marketing",
+      "status": 200,
+      "heading": "Marketing software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 33921
+    },
+    {
+      "path": "/categories/other",
+      "status": 200,
+      "heading": "Other software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 19762
+    },
+    {
+      "path": "/categories/portfolio",
+      "status": 200,
+      "heading": "Portfolio software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 33576
+    },
+    {
+      "path": "/categories/productivity",
+      "status": 200,
+      "heading": "Productivity software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 34231
+    },
+    {
+      "path": "/categories/programming-language",
+      "status": 200,
+      "heading": "Programming Language software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 33899
+    },
+    {
+      "path": "/categories/saas",
+      "status": 200,
+      "heading": "SaaS software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 79113
+    },
+    {
+      "path": "/categories/seo-tools",
+      "status": 200,
+      "heading": "SEO Tools software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 66226
+    },
+    {
+      "path": "/categories/social-media-management",
+      "status": 200,
+      "heading": "Social Media Management software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 61555
+    },
+    {
+      "path": "/categories/video-editing",
+      "status": 200,
+      "heading": "Video Editing software and products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 64957
+    },
+    {
+      "path": "/cli",
+      "status": 200,
+      "heading": "CLI and public API",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 14453
+    },
+    {
+      "path": "/compare",
+      "status": 200,
+      "heading": "Compare products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2937
+    },
+    {
+      "path": "/cookies",
+      "status": 200,
+      "heading": "Cookie policy",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 31704
+    },
+    {
+      "path": "/country",
+      "status": 200,
+      "heading": "Makers by country",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2707
+    },
+    {
+      "path": "/dashboard",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 15908
+    },
+    {
+      "path": "/dashboard/analytics",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 15849
+    },
+    {
+      "path": "/dashboard/directory-submissions",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 13395
+    },
+    {
+      "path": "/dashboard/notifications",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 19816
+    },
+    {
+      "path": "/dashboard/products",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 13809
+    },
+    {
+      "path": "/dashboard/products/new",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 17688
+    },
+    {
+      "path": "/dashboard/profile",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12569
+    },
+    {
+      "path": "/dashboard/settings",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 17136
+    },
+    {
+      "path": "/dashboard/streaks",
+      "status": 200,
+      "heading": null,
+      "protected": true,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 13371
+    },
+    {
+      "path": "/directories",
+      "status": 200,
+      "heading": "Startup directories",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 21461
+    },
+    {
+      "path": "/directories/capterra",
+      "status": 200,
+      "heading": "Capterra",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4383
+    },
+    {
+      "path": "/directories/chrome-web-store",
+      "status": 200,
+      "heading": "Chrome Web Store",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 64650
+    },
+    {
+      "path": "/directories/clutch",
+      "status": 200,
+      "heading": "Clutch",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5613
+    },
+    {
+      "path": "/directories/crunchbase",
+      "status": 200,
+      "heading": "Crunchbase",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3003
+    },
+    {
+      "path": "/directories/dev-community",
+      "status": 200,
+      "heading": "DEV Community",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 11326
+    },
+    {
+      "path": "/directories/g2",
+      "status": 200,
+      "heading": "G2",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5854
+    },
+    {
+      "path": "/directories/google-business-profile",
+      "status": 200,
+      "heading": "Google Business Profile",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 65567
+    },
+    {
+      "path": "/directories/hacker-news",
+      "status": 200,
+      "heading": "Hacker News",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8089
+    },
+    {
+      "path": "/directories/leaderboard",
+      "status": 200,
+      "heading": "Domain Rating leaderboard",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 20650
+    },
+    {
+      "path": "/directories/make-app-directory",
+      "status": 200,
+      "heading": "Make App Directory",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9856
+    },
+    {
+      "path": "/directories/n8n-integrations",
+      "status": 200,
+      "heading": "n8n Integrations",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3260
+    },
+    {
+      "path": "/directories/notion-marketplace",
+      "status": 200,
+      "heading": "Notion Marketplace",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10903
+    },
+    {
+      "path": "/directories/product-hunt",
+      "status": 200,
+      "heading": "Product Hunt",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 7713
+    },
+    {
+      "path": "/directories/slack-app-directory",
+      "status": 200,
+      "heading": "Slack App Directory",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8175
+    },
+    {
+      "path": "/directories/sourceforge",
+      "status": 200,
+      "heading": "SourceForge",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10148
+    },
+    {
+      "path": "/directories/trustpilot",
+      "status": 200,
+      "heading": "Trustpilot",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12502
+    },
+    {
+      "path": "/directories/unsplash",
+      "status": 200,
+      "heading": "Unsplash",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9119
+    },
+    {
+      "path": "/directories/zapier-app-directory",
+      "status": 200,
+      "heading": "Zapier App Directory",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5583
+    },
+    {
+      "path": "/embed",
+      "status": 200,
+      "heading": "This week’s launches widget",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 50473
+    },
+    {
+      "path": "/faq",
+      "status": 200,
+      "heading": "Frequently asked questions",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2071
+    },
+    {
+      "path": "/feeds",
+      "status": 200,
+      "heading": "RSS feeds",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2685
+    },
+    {
+      "path": "/listing-policy",
+      "status": 200,
+      "heading": "Listing and backlink policy",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12809
+    },
+    {
+      "path": "/makers",
+      "status": 200,
+      "heading": "Makers",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10791
+    },
+    {
+      "path": "/mcp",
+      "status": 200,
+      "heading": "MCP server",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12615
+    },
+    {
+      "path": "/newsletter",
+      "status": 200,
+      "heading": "The weekly launch digest",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 23493
+    },
+    {
+      "path": "/platform",
+      "status": 200,
+      "heading": "Platforms",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4251
+    },
+    {
+      "path": "/platform/web",
+      "status": 200,
+      "heading": "Web",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4339
+    },
+    {
+      "path": "/pricing",
+      "status": 200,
+      "heading": "Pricing",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3693
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "heading": "Privacy Policy",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 19195
+    },
+    {
+      "path": "/products",
+      "status": 200,
+      "heading": "Startup product directory",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10716
+    },
+    {
+      "path": "/products/agentskills-codes",
+      "status": 200,
+      "heading": "agentskills.codes",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 36082
+    },
+    {
+      "path": "/products/agentskills-codes/reviews",
+      "status": 200,
+      "heading": "Reviews for agentskills.codes",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 27293
+    },
+    {
+      "path": "/products/augela",
+      "status": 200,
+      "heading": "Augela",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12619
+    },
+    {
+      "path": "/products/augela/reviews",
+      "status": 200,
+      "heading": "Reviews for Augela",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 7658
+    },
+    {
+      "path": "/products/bill-of-sale-app",
+      "status": 200,
+      "heading": "Bill of Sale App",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9556
+    },
+    {
+      "path": "/products/bill-of-sale-app/reviews",
+      "status": 200,
+      "heading": "Reviews for Bill of Sale App",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6803
+    },
+    {
+      "path": "/products/cloutstack",
+      "status": 200,
+      "heading": "CloutStack",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 34203
+    },
+    {
+      "path": "/products/cloutstack/reviews",
+      "status": 200,
+      "heading": "Reviews for CloutStack",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 26669
+    },
+    {
+      "path": "/products/craked-dev",
+      "status": 200,
+      "heading": "craked.dev",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 25303
+    },
+    {
+      "path": "/products/craked-dev/reviews",
+      "status": 200,
+      "heading": "Reviews for craked.dev",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 22691
+    },
+    {
+      "path": "/products/developer-tools-pro",
+      "status": 200,
+      "heading": "DevT Pro",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 22714
+    },
+    {
+      "path": "/products/developer-tools-pro/reviews",
+      "status": 200,
+      "heading": "Reviews for DevT Pro",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 16190
+    },
+    {
+      "path": "/products/fastminify",
+      "status": 200,
+      "heading": "FastMinify",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10909
+    },
+    {
+      "path": "/products/fastminify/reviews",
+      "status": 200,
+      "heading": "Reviews for FastMinify",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8205
+    },
+    {
+      "path": "/products/fetchbean",
+      "status": 200,
+      "heading": "Fetchbean",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10452
+    },
+    {
+      "path": "/products/fetchbean/reviews",
+      "status": 200,
+      "heading": "Reviews for Fetchbean",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4900
+    },
+    {
+      "path": "/products/gigmap",
+      "status": 200,
+      "heading": "GigMap",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10661
+    },
+    {
+      "path": "/products/gigmap/reviews",
+      "status": 200,
+      "heading": "Reviews for GigMap",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3890
+    },
+    {
+      "path": "/products/homy",
+      "status": 200,
+      "heading": "Homy",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8080
+    },
+    {
+      "path": "/products/homy/reviews",
+      "status": 200,
+      "heading": "Reviews for Homy",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6595
+    },
+    {
+      "path": "/products/jobloom",
+      "status": 200,
+      "heading": "Jobloom",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9457
+    },
+    {
+      "path": "/products/jobloom/reviews",
+      "status": 200,
+      "heading": "Reviews for Jobloom",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8428
+    },
+    {
+      "path": "/products/launchwise",
+      "status": 200,
+      "heading": "LaunchWise",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10378
+    },
+    {
+      "path": "/products/launchwise/reviews",
+      "status": 200,
+      "heading": "Reviews for LaunchWise",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 21666
+    },
+    {
+      "path": "/products/liveclock-online",
+      "status": 200,
+      "heading": "LiveClock Online",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 18963
+    },
+    {
+      "path": "/products/liveclock-online/reviews",
+      "status": 200,
+      "heading": "Reviews for LiveClock Online",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 18718
+    },
+    {
+      "path": "/products/mailient",
+      "status": 200,
+      "heading": "Mailient",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9346
+    },
+    {
+      "path": "/products/mailient/reviews",
+      "status": 200,
+      "heading": "Reviews for Mailient",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 23372
+    },
+    {
+      "path": "/products/makebpm",
+      "status": 200,
+      "heading": "MakeBPM",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 24187
+    },
+    {
+      "path": "/products/makebpm/reviews",
+      "status": 200,
+      "heading": "Reviews for MakeBPM",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 15126
+    },
+    {
+      "path": "/products/nativeship",
+      "status": 200,
+      "heading": "NativeShip",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12623
+    },
+    {
+      "path": "/products/nativeship/reviews",
+      "status": 200,
+      "heading": "Reviews for NativeShip",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9275
+    },
+    {
+      "path": "/products/prava-ai",
+      "status": 200,
+      "heading": "Prava Ai",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10851
+    },
+    {
+      "path": "/products/prava-ai/reviews",
+      "status": 200,
+      "heading": "Reviews for Prava Ai",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 7891
+    },
+    {
+      "path": "/products/rayxis-gifts",
+      "status": 200,
+      "heading": "RAYXIS Gifts",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6529
+    },
+    {
+      "path": "/products/rayxis-gifts/reviews",
+      "status": 200,
+      "heading": "Reviews for RAYXIS Gifts",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6488
+    },
+    {
+      "path": "/products/revenuebug",
+      "status": 200,
+      "heading": "RevenueBug",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 14568
+    },
+    {
+      "path": "/products/revenuebug/reviews",
+      "status": 200,
+      "heading": "Reviews for RevenueBug",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12809
+    },
+    {
+      "path": "/products/roman-urdu-to-english-converter",
+      "status": 200,
+      "heading": "Roman Urdu to English Converter",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10661
+    },
+    {
+      "path": "/products/roman-urdu-to-english-converter/reviews",
+      "status": 200,
+      "heading": "Reviews for Roman Urdu to English Converter",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 17882
+    },
+    {
+      "path": "/products/scrolllaunch",
+      "status": 200,
+      "heading": "ScrollLaunch",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 17240
+    },
+    {
+      "path": "/products/scrolllaunch/reviews",
+      "status": 200,
+      "heading": "Reviews for ScrollLaunch",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10401
+    },
+    {
+      "path": "/products/searchspot",
+      "status": 200,
+      "heading": "SearchSpot",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12468
+    },
+    {
+      "path": "/products/searchspot/reviews",
+      "status": 200,
+      "heading": "Reviews for SearchSpot",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 25849
+    },
+    {
+      "path": "/products/seedance-2-5",
+      "status": 200,
+      "heading": "Seedance 2.5",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 50279
+    },
+    {
+      "path": "/products/seedance-2-5/reviews",
+      "status": 200,
+      "heading": "Reviews for Seedance 2.5",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 56569
+    },
+    {
+      "path": "/products/seobeast",
+      "status": 200,
+      "heading": "SEOBeast",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 61382
+    },
+    {
+      "path": "/products/seobeast/reviews",
+      "status": 200,
+      "heading": "Reviews for SEOBeast",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 58770
+    },
+    {
+      "path": "/products/sidekik",
+      "status": 200,
+      "heading": "Nice One CRM",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 58921
+    },
+    {
+      "path": "/products/sidekik/reviews",
+      "status": 200,
+      "heading": "Reviews for Nice One CRM",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 25874
+    },
+    {
+      "path": "/products/skylab",
+      "status": 200,
+      "heading": "SkyLab",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 22406
+    },
+    {
+      "path": "/products/skylab/reviews",
+      "status": 200,
+      "heading": "Reviews for SkyLab",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 19673
+    },
+    {
+      "path": "/products/sociomee-ai",
+      "status": 200,
+      "heading": "SocioMee AI",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 20305
+    },
+    {
+      "path": "/products/sociomee-ai/reviews",
+      "status": 200,
+      "heading": "Reviews for SocioMee AI",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 20137
+    },
+    {
+      "path": "/products/speedyindex",
+      "status": 200,
+      "heading": "SpeedyIndex: Fast Google Indexing Service",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 18558
+    },
+    {
+      "path": "/products/speedyindex/reviews",
+      "status": 200,
+      "heading": "Reviews for SpeedyIndex: Fast Google Indexing Service",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 27531
+    },
+    {
+      "path": "/products/spotyourbid",
+      "status": 200,
+      "heading": "SpotYourBid",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 29519
+    },
+    {
+      "path": "/products/spotyourbid/reviews",
+      "status": 200,
+      "heading": "Reviews for SpotYourBid",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 23758
+    },
+    {
+      "path": "/products/toolpdfs",
+      "status": 200,
+      "heading": "ToolPDFs",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 26853
+    },
+    {
+      "path": "/products/toolpdfs/reviews",
+      "status": 200,
+      "heading": "Reviews for ToolPDFs",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 24792
+    },
+    {
+      "path": "/products/tourr",
+      "status": 200,
+      "heading": "Tourr",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 24551
+    },
+    {
+      "path": "/products/tourr/reviews",
+      "status": 200,
+      "heading": "Reviews for Tourr",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 11026
+    },
+    {
+      "path": "/products/widgetkraft",
+      "status": 200,
+      "heading": "WidgetKraft",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 11559
+    },
+    {
+      "path": "/products/widgetkraft/reviews",
+      "status": 200,
+      "heading": "Reviews for WidgetKraft",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 7185
+    },
+    {
+      "path": "/recent",
+      "status": 200,
+      "heading": "Recently launched",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10954
+    },
+    {
+      "path": "/refund-policy",
+      "status": 200,
+      "heading": "Refund &amp; cancellation policy",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 29345
+    },
+    {
+      "path": "/stats",
+      "status": 200,
+      "heading": "Platform stats",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 56681
+    },
+    {
+      "path": "/streaks",
+      "status": 200,
+      "heading": "Streak leaderboard",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 40887
+    },
+    {
+      "path": "/tags",
+      "status": 200,
+      "heading": "Product tags",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3329
+    },
+    {
+      "path": "/tags/product-discovery",
+      "status": 200,
+      "heading": "Product discovery",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5679
+    },
+    {
+      "path": "/tags/product-launches",
+      "status": 200,
+      "heading": "Product launches",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5066
+    },
+    {
+      "path": "/tags/seo",
+      "status": 200,
+      "heading": "SEO",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4732
+    },
+    {
+      "path": "/tags/startup-directories",
+      "status": 200,
+      "heading": "Startup directories",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6073
+    },
+    {
+      "path": "/tech",
+      "status": 200,
+      "heading": "Tech stack",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4227
+    },
+    {
+      "path": "/terms",
+      "status": 200,
+      "heading": "Terms of Service",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 16804
+    },
+    {
+      "path": "/tools",
+      "status": 200,
+      "heading": "Free tools for your next launch",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2624
+    },
+    {
+      "path": "/tools/ai-txt-generator",
+      "status": 200,
+      "heading": "ai.txt generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4031
+    },
+    {
+      "path": "/tools/backlink-value-calculator",
+      "status": 200,
+      "heading": "Backlink value calculator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3317
+    },
+    {
+      "path": "/tools/broken-link-checker",
+      "status": 200,
+      "heading": "Broken link checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4724
+    },
+    {
+      "path": "/tools/bulk-domain-rating",
+      "status": 200,
+      "heading": "Bulk Domain Rating checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10312
+    },
+    {
+      "path": "/tools/canonical-url-checker",
+      "status": 200,
+      "heading": "Canonical url checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10311
+    },
+    {
+      "path": "/tools/cookie-policy-generator",
+      "status": 200,
+      "heading": "Cookie policy generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10305
+    },
+    {
+      "path": "/tools/csv-to-markdown",
+      "status": 200,
+      "heading": "Csv to markdown",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10810
+    },
+    {
+      "path": "/tools/dns-lookup",
+      "status": 200,
+      "heading": "Dns lookup",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 10819
+    },
+    {
+      "path": "/tools/dofollow-nofollow-checker",
+      "status": 200,
+      "heading": "Dofollow nofollow checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 11648
+    },
+    {
+      "path": "/tools/domain-rating",
+      "status": 200,
+      "heading": "Ahrefs Domain Rating checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 33219
+    },
+    {
+      "path": "/tools/email-auth-checker",
+      "status": 200,
+      "heading": "SPF, DKIM &amp; DMARC checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 33199
+    },
+    {
+      "path": "/tools/email-signature-generator",
+      "status": 200,
+      "heading": "Email signature generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 33219
+    },
+    {
+      "path": "/tools/faq-schema-generator",
+      "status": 200,
+      "heading": "FAQ schema generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 34642
+    },
+    {
+      "path": "/tools/favicon-generator",
+      "status": 200,
+      "heading": "Favicon generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 34659
+    },
+    {
+      "path": "/tools/geo-checker",
+      "status": 200,
+      "heading": "GEO / AI citation readiness",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 33725
+    },
+    {
+      "path": "/tools/heading-analyzer",
+      "status": 200,
+      "heading": "Heading analyzer",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 14265
+    },
+    {
+      "path": "/tools/hreflang-checker",
+      "status": 200,
+      "heading": "Hreflang checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 13203
+    },
+    {
+      "path": "/tools/html-to-markdown",
+      "status": 200,
+      "heading": "Html to markdown",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 16477
+    },
+    {
+      "path": "/tools/http-header-checker",
+      "status": 200,
+      "heading": "Http header checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 13658
+    },
+    {
+      "path": "/tools/image-alt-checker",
+      "status": 200,
+      "heading": "Image alt checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 15051
+    },
+    {
+      "path": "/tools/indexnow-tester",
+      "status": 200,
+      "heading": "Indexnow tester",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 12763
+    },
+    {
+      "path": "/tools/iso-week",
+      "status": 200,
+      "heading": "ISO week finder",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4846
+    },
+    {
+      "path": "/tools/json-to-markdown",
+      "status": 200,
+      "heading": "Json to markdown",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8007
+    },
+    {
+      "path": "/tools/keyword-density",
+      "status": 200,
+      "heading": "Keyword density",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9088
+    },
+    {
+      "path": "/tools/keyword-difficulty",
+      "status": 200,
+      "heading": "Keyword difficulty",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9074
+    },
+    {
+      "path": "/tools/keyword-generator",
+      "status": 200,
+      "heading": "Keyword generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5756
+    },
+    {
+      "path": "/tools/launch-checklist",
+      "status": 200,
+      "heading": "Launch checklist",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8281
+    },
+    {
+      "path": "/tools/llms-txt-generator",
+      "status": 200,
+      "heading": "llms.txt generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8360
+    },
+    {
+      "path": "/tools/llms-txt-validator",
+      "status": 200,
+      "heading": "Llms txt validator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6882
+    },
+    {
+      "path": "/tools/mcp-json-generator",
+      "status": 200,
+      "heading": "MCP client config generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6857
+    },
+    {
+      "path": "/tools/meta-description",
+      "status": 200,
+      "heading": "Meta description",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5807
+    },
+    {
+      "path": "/tools/meta-tags-checker",
+      "status": 200,
+      "heading": "Meta tags checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4468
+    },
+    {
+      "path": "/tools/og-image-generator",
+      "status": 200,
+      "heading": "Og image generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2642
+    },
+    {
+      "path": "/tools/open-graph",
+      "status": 200,
+      "heading": "Open graph",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2738
+    },
+    {
+      "path": "/tools/page-speed-checker",
+      "status": 200,
+      "heading": "Page speed checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2929
+    },
+    {
+      "path": "/tools/paste-to-markdown",
+      "status": 200,
+      "heading": "Paste to markdown",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2830
+    },
+    {
+      "path": "/tools/press-kit-generator",
+      "status": 200,
+      "heading": "Press kit generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3080
+    },
+    {
+      "path": "/tools/privacy-policy-generator",
+      "status": 200,
+      "heading": "Privacy policy generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 7191
+    },
+    {
+      "path": "/tools/qr-code-generator",
+      "status": 200,
+      "heading": "QR code generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5986
+    },
+    {
+      "path": "/tools/readability-checker",
+      "status": 200,
+      "heading": "Readability checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8081
+    },
+    {
+      "path": "/tools/reading-time",
+      "status": 200,
+      "heading": "Reading time",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3879
+    },
+    {
+      "path": "/tools/redirect-checker",
+      "status": 200,
+      "heading": "Redirect checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5689
+    },
+    {
+      "path": "/tools/redirect-generator",
+      "status": 200,
+      "heading": "Redirect generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3272
+    },
+    {
+      "path": "/tools/robots-txt-generator",
+      "status": 200,
+      "heading": "robots.txt generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2962
+    },
+    {
+      "path": "/tools/robots-txt-tester",
+      "status": 200,
+      "heading": "robots.txt tester",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3439
+    },
+    {
+      "path": "/tools/schema-markup-checker",
+      "status": 200,
+      "heading": "Schema markup checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3975
+    },
+    {
+      "path": "/tools/seo-checker",
+      "status": 200,
+      "heading": "On-page SEO audit",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4338
+    },
+    {
+      "path": "/tools/serp-preview",
+      "status": 200,
+      "heading": "Serp preview",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5640
+    },
+    {
+      "path": "/tools/show-hn-title-scorer",
+      "status": 200,
+      "heading": "Show HN title scorer",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8056
+    },
+    {
+      "path": "/tools/sitemap-analytics",
+      "status": 200,
+      "heading": "Sitemap analytics",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4131
+    },
+    {
+      "path": "/tools/sitemap-checker",
+      "status": 200,
+      "heading": "Sitemap checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3388
+    },
+    {
+      "path": "/tools/sitemap-compare",
+      "status": 200,
+      "heading": "Sitemap compare",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 7030
+    },
+    {
+      "path": "/tools/sitemap-frequency-analyzer",
+      "status": 200,
+      "heading": "Sitemap frequency analyzer",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8823
+    },
+    {
+      "path": "/tools/sitemap-generator",
+      "status": 200,
+      "heading": "Sitemap generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5838
+    },
+    {
+      "path": "/tools/sitemap-index-generator",
+      "status": 200,
+      "heading": "Sitemap index generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 9265
+    },
+    {
+      "path": "/tools/sitemap-link-counter",
+      "status": 200,
+      "heading": "Sitemap link counter",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 8030
+    },
+    {
+      "path": "/tools/sitemap-split-merge",
+      "status": 200,
+      "heading": "Sitemap split merge",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4212
+    },
+    {
+      "path": "/tools/sitemap-url-extractor",
+      "status": 200,
+      "heading": "Sitemap url extractor",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4735
+    },
+    {
+      "path": "/tools/sitemap-validator",
+      "status": 200,
+      "heading": "Sitemap validator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4056
+    },
+    {
+      "path": "/tools/slug-generator",
+      "status": 200,
+      "heading": "Slug generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3295
+    },
+    {
+      "path": "/tools/ssl-checker",
+      "status": 200,
+      "heading": "Ssl checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3293
+    },
+    {
+      "path": "/tools/startup-name-generator",
+      "status": 200,
+      "heading": "Startup name generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 6563
+    },
+    {
+      "path": "/tools/startup-validation",
+      "status": 200,
+      "heading": "Startup validation",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5347
+    },
+    {
+      "path": "/tools/tagline-generator",
+      "status": 200,
+      "heading": "Tagline generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3627
+    },
+    {
+      "path": "/tools/terms-of-service-generator",
+      "status": 200,
+      "heading": "Terms of service generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3607
+    },
+    {
+      "path": "/tools/title-tag-generator",
+      "status": 200,
+      "heading": "Title tag generator",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2501
+    },
+    {
+      "path": "/tools/utm-builder",
+      "status": 200,
+      "heading": "UTM link builder",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 4821
+    },
+    {
+      "path": "/tools/webpage-to-markdown",
+      "status": 200,
+      "heading": "Webpage to markdown",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3158
+    },
+    {
+      "path": "/tools/website-compare",
+      "status": 200,
+      "heading": "Website SEO comparison",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3166
+    },
+    {
+      "path": "/tools/website-down-checker",
+      "status": 200,
+      "heading": "Website down checker",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3500
+    },
+    {
+      "path": "/tools/whois-lookup",
+      "status": 200,
+      "heading": "Whois lookup",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 2405
+    },
+    {
+      "path": "/tools/word-counter",
+      "status": 200,
+      "heading": "Word counter",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3379
+    },
+    {
+      "path": "/tools/xml-to-markdown",
+      "status": 200,
+      "heading": "Xml to markdown",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 5079
+    },
+    {
+      "path": "/top",
+      "status": 200,
+      "heading": "Top 100 products",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 17923
+    },
+    {
+      "path": "/upcoming",
+      "status": 200,
+      "heading": "Upcoming launches",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 38065
+    },
+    {
+      "path": "/week",
+      "status": 200,
+      "heading": "Launch weeks",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 11763
+    },
+    {
+      "path": "/week/2026/43",
+      "status": 200,
+      "heading": "Week 43, 2026",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 11712
+    },
+    {
+      "path": "/why",
+      "status": 200,
+      "heading": "Why launch here",
+      "protected": false,
+      "hasMain": true,
+      "errorOverlay": false,
+      "milliseconds": 3214
+    }
+  ]
+}

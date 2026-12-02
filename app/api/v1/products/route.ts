@@ -1,6 +1,9 @@
-import { NextResponse } from 'next/server';
+import { after, NextResponse } from 'next/server';
+import {publicCatalog} from '@/lib/public-catalog';
 import { getCategories, listProducts } from '@/lib/db/queries';
 import { SITE } from '@/lib/site';
+import { classifyMachineEndpoint } from '@/lib/agent-telemetry';
+import { clientKeyFromHeaders, recordAgentMatchBatch } from '@/lib/agent-telemetry-db';
 
 export const dynamic = 'force-dynamic';
 
@@ -12,38 +15,40 @@ export async function GET(request: Request) {
   const limitParam = Number(searchParams.get('limit') ?? '50');
   const limit = Number.isFinite(limitParam) ? Math.min(Math.max(limitParam, 1), 200) : 50;
 
-  const [products, categories] = await Promise.all([
-    listProducts({ q, category, limit }),
+  const offset=Math.max(0,Math.min(1000000,parseInt(searchParams.get('offset')??'0')||0));
+  const [catalog, categories] = await Promise.all([
+    publicCatalog({ q, category, limit,offset }),
     getCategories(),
   ]);
+
+  const cls = classifyMachineEndpoint('rest_api', request.headers.get('user-agent'), request.headers.get('accept'));
+  if (!cls.skip && catalog.products.length) {
+    const clientKey = clientKeyFromHeaders(request.headers);
+    const ids = catalog.products.map((p) => p.id);
+    after(() =>
+      recordAgentMatchBatch({
+        productIds: ids,
+        channel: 'rest_api',
+        family: cls.family,
+        intent: q || category ? 'search_match' : 'leaderboard_hit',
+        query: q ?? category ?? undefined,
+        clientKey,
+      }),
+    );
+  }
 
   return NextResponse.json(
     {
       site: SITE.name,
       url: SITE.url,
-      count: products.length,
+      count: catalog.products.length,
+      hasMore:catalog.hasMore,nextOffset:catalog.nextOffset,
       categories: categories.map((entry) => ({
         name: entry.name,
         slug: entry.slug,
         count: entry.count,
       })),
-      products: products.map((product) => ({
-        id: product.id,
-        slug: product.slug,
-        name: product.name,
-        tagline: product.tagline,
-        website: product.website,
-        logoUrl: product.logoUrl,
-        pricing: product.pricingType,
-        categories: product.categories,
-        upvotes: product.upvotes,
-        reviews: product.reviewCount,
-        rating: Number(product.reviewRatingAvg.toFixed(2)),
-        premium: product.premiumListing,
-        launchWeek: product.launchWeek,
-        url: `${SITE.url}/products/${product.slug}`,
-        markdown: `${SITE.url}/api/md/${product.slug}`,
-      })),
+      products:catalog.products,
     },
     {
       headers: {

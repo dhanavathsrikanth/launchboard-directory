@@ -1,4 +1,5 @@
 'use client';
+import { Button } from '@/components/ui/button';
 
 import { useState } from 'react';
 import { GoogleIcon } from './icons';
@@ -31,7 +32,7 @@ export function GoogleButton({ next }: { next: string }) {
 
   return (
     <div>
-      <button
+      <Button
         type="button"
         onClick={start}
         disabled={pending}
@@ -43,7 +44,7 @@ export function GoogleButton({ next }: { next: string }) {
           <GoogleIcon />
         )}
         {pending ? 'Connecting to Google…' : 'Continue with Google'}
-      </button>
+      </Button>
       {error ? (
         <p role="alert" className="mt-3 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">
           {error}

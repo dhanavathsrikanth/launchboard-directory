@@ -1,4 +1,6 @@
 'use client';
+import { Textarea } from '@/components/ui/textarea';
+import { Button } from '@/components/ui/button';
 
 import { useActionState, useState } from 'react';
 import { Icon } from './Icons';
@@ -30,7 +32,7 @@ export function ReviewForm({
         <span className="mb-1.5 block text-xs font-medium text-gray-600">Rating</span>
         <div className="flex items-center gap-1" role="radiogroup" aria-label="Rating out of 5">
           {[1, 2, 3, 4, 5].map((n) => (
-            <button
+            <Button variant="ghost"
               key={n}
               type="button"
               role="radio"
@@ -43,7 +45,7 @@ export function ReviewForm({
                 name="star"
                 className={`h-6 w-6 ${n <= rating ? 'text-amber-500' : 'text-gray-300'}`}
               />
-            </button>
+            </Button>
           ))}
           <span className="ml-2 text-xs text-gray-500">
             {rating > 0 ? `${rating} / 5` : 'Pick a rating'}
@@ -55,7 +57,7 @@ export function ReviewForm({
         <label htmlFor="body" className="mb-1.5 block text-xs font-medium text-gray-600">
           Your review
         </label>
-        <textarea
+        <Textarea
           id="body"
           name="body"
           rows={4}
@@ -74,13 +76,13 @@ export function ReviewForm({
         </p>
       ) : null}
 
-      <button
+      <Button
         type="submit"
         disabled={pending}
         className="inline-flex h-9 items-center justify-center gap-2 rounded-xl bg-gray-900 px-4 text-sm font-medium text-gray-50 shadow-[0_1px_2px_rgba(0,0,0,0.1)] transition-all hover:bg-gray-800 hover:ring-4 hover:ring-gray-200 disabled:opacity-60"
       >
         {pending ? 'Saving…' : existing ? 'Update review' : 'Publish review'}
-      </button>
+      </Button>
       <p className="text-xs text-gray-400">
         One review per product; publishing again replaces your previous review.
       </p>

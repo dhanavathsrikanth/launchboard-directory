@@ -1,10 +1,81 @@
 import Link from 'next/link';
-import { getBoard,getWeekList } from '@/lib/db/queries';
-import { Icon } from './Icons';
+import { getBoard, getWeekList, type BoardProduct } from '@/lib/db/queries';
+import { Megaphone, Flame, ArrowRight, Trophy } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
+import styles from './RightRail.module.css';
+import { isoWeek, shiftWeek, weekKey, type Week } from '@/lib/weeks';
 
 export async function RightRail(){
- const weeks=await getWeekList(2); const past=weeks[1]??weeks[0];
- const entries=past?await getBoard(past.year,past.week):[];
- const promoted=entries.find(p=>p.premiumListing);
- return <aside className="right-rail" aria-label="Community highlights"><div className="rail-sticky"><div className="rail-toolbar"><Link href="/pricing#advertise">⚑ Advertise</Link><Link href="/dashboard/streaks" aria-label="Your streak">♨</Link></div>{promoted&&<article className="promoted-card"><img src={promoted.logoUrl} alt="" width={36} height={36}/><Link href={`/products/${promoted.slug}`} rel="sponsored" className="float-right button-dark-small">Visit ↗</Link><h3>{promoted.name}</h3><p>{promoted.tagline}</p><div className="card-meta"><Link href="/pricing#advertise">Advertise ↗</Link><span>Promoted</span></div></article>}<Link href="/pricing#advertise" className="advertise-card"><span>⚑</span><strong>Your ad here</strong><small>Reach makers discovering their next tool</small></Link><div className="rail-label"><Icon name="trophy" className="h-3 w-3 text-amber-500"/><strong>{weeks[1]?"Last week’s best":"Community favourites"}</strong><Link href={past?`/week/${past.year}/${past.week}`:'/top'} aria-label="View leaderboard">→</Link></div>{entries.slice(0,3).map((p,i)=><Link className="rail-product" key={p.id} href={`/products/${p.slug}`}><img src={p.logoUrl} alt="" width={44} height={44}/><span><strong>{p.name} <small>{['🥇','🥈','🥉'][i]}</small></strong><small>{p.tagline}</small></span><em>♨ {p.upvotes}</em></Link>)}<div className="rail-discover"><p className="section-label">Keep exploring</p>{[['Top 100','/top'],['Recently launched','/recent'],['Compare products','/compare'],['Browse makers','/makers'],['Free launch tools','/tools']].map(([t,h])=><Link key={h} href={h}>{t}<span>↗</span></Link>)}</div></div></aside>;
+  let entries: BoardProduct[] = [];
+  let previousWeek: Week | undefined;
+  let past: Week | undefined;
+
+  try {
+    const weeks = await getWeekList(12);
+    const previous = shiftWeek(isoWeek(new Date()), -1);
+    previousWeek = weeks.find(candidate => weekKey(candidate) === weekKey(previous));
+    past = previousWeek ?? weeks[1] ?? weeks[0];
+    if (past) {
+      entries = await getBoard(past.year, past.week);
+    }
+  } catch (err) {
+    console.error('Failed to load RightRail data:', err);
+  }
+
+  return (
+    <aside className={`right-rail ${styles.rail}`} aria-label="Community highlights">
+      <div className="rail-sticky">
+        <div className={styles.toolbar}>
+          <Button asChild variant="ghost" size="sm" className={styles.advertise}>
+            <Link href="/pricing#advertise"><Megaphone size={18}/>Advertise</Link>
+          </Button>
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Button asChild variant="ghost" size="icon" className={styles.streak}>
+                <Link href="/dashboard/streaks" aria-label="Your streak"><Flame size={25}/></Link>
+              </Button>
+            </TooltipTrigger>
+            <TooltipContent side="bottom">View your streak</TooltipContent>
+          </Tooltip>
+        </div>
+
+        <Link href="/pricing#advertise" className={styles.adCard}>
+          <span><Megaphone size={19}/></span>
+          <strong>Your ad here</strong>
+          <small>From $29 per ISO week</small>
+        </Link>
+
+        <section className={styles.leaderboard} aria-label={previousWeek ? "Last week's best" : "Community favourites"}>
+          <div className={styles.heading}>
+            <Trophy size={15}/>
+            <h2>{previousWeek ? "Last week's best" : "Community favourites"}</h2>
+            <Link href={past ? `/week/${past.year}/${past.week}` : '/top'} aria-label="View leaderboard">
+              <ArrowRight size={16}/>
+            </Link>
+          </div>
+
+          {entries.slice(0, 3).map((p, i) => (
+            <Link className={styles.product} key={p.id} href={`/products/${p.slug}?from=right_rail`}>
+              <img src={p.logoUrl} alt="" width={44} height={44}/>
+              <span className={styles.productCopy}>
+                <strong>
+                  {p.name}
+                  <span className={`${styles.medal} ${styles[`rank${i+1}`]}`} aria-label={`Rank ${i+1}`}>
+                    <Trophy size={13}/><b>{i+1}</b>
+                  </span>
+                </strong>
+                <small>{p.tagline}</small>
+              </span>
+              <span className={styles.votes}><Flame size={13}/>{p.upvotes}</span>
+            </Link>
+          ))}
+
+          {!entries.length && (
+            <p className={styles.empty}>Weekly favourites appear here after products launch.</p>
+          )}
+        </section>
+      </div>
+    </aside>
+  );
 }

@@ -1,3 +1,6 @@
+import { PageHeading, EmptyState } from '@/components/DirectoryUI';
+import { Card } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
 import {pageMetadata,itemList} from '@/lib/seo';
 import {StructuredData} from '@/components/StructuredData';
 import Link from 'next/link';
@@ -13,34 +16,25 @@ export default async function CategoriesPage() {
   const categories = await getCategories();
 
   return (
-    <div className="pt-6 min-[1180px]:pt-0"><StructuredData data={itemList(categories.map(c=>({name:c.name,path:"/categories/"+c.slug})),"Software categories")}/>
-      <h1 className="text-2xl font-semibold tracking-tight text-gray-900">Categories</h1>
-      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-gray-600">
-        {categories.length} shelves, ordered alphabetically. Each one lists every approved launch
-        filed under it.
-      </p>
+    <div className="full-width-page"><StructuredData data={itemList(categories.map(c=>({name:c.name,path:"/categories/"+c.slug})),"Software categories")}/>
+      <PageHeading title="Categories" description={`${categories.length} categories to explore. Find approved launches organized around the work you need to do.`}/>
 
       {categories.length === 0 ? (
-        <p className="mt-8 text-sm text-gray-500">No categories have launches yet.</p>
+        <EmptyState title="Categories are getting started" description="Approved product launches will appear here by category." href="/products" label="Browse products"/>
       ) : (
-        <div className="mt-6 grid gap-3 sm:grid-cols-2">
+        <div className="grid gap-3 px-7 pb-7 sm:grid-cols-2">
           {categories.map((category) => (
-            <Link
-              key={category.id}
-              href={`/categories/${category.slug}`}
-              className="group rounded-2xl border border-gray-200 bg-white/70 p-5 transition-all hover:border-gray-300 hover:bg-white hover:shadow-[0_1px_3px_rgba(0,0,0,0.05)]"
-            >
+            <Card key={category.id} className="group gap-0 rounded-xl border-slate-200 bg-white p-0 shadow-none transition-colors hover:border-slate-300">
+            <Link href={`/categories/${category.slug}`} className="block h-full p-5">
               <div className="flex items-center gap-3">
                 <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gray-50 text-gray-500 transition-colors group-hover:bg-gray-900 group-hover:text-white">
                   <Icon name="tag" className="h-4 w-4" />
                 </span>
                 <span className="text-sm font-semibold text-gray-900">{category.name}</span>
-                <span className="ml-auto rounded-full bg-gray-100 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-gray-500">
-                  {category.count}
-                </span>
+                <Badge variant="secondary" className="ml-auto text-[10px] font-medium tabular-nums">{category.count}</Badge>
               </div>
               <p className="mt-3 text-xs leading-relaxed text-gray-500">{category.blurb}</p>
-            </Link>
+            </Link></Card>
           ))}
         </div>
       )}

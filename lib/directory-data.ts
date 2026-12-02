@@ -1,3 +1,4 @@
+import {cache} from 'react';
 import { sql } from '@/lib/db';
 import { getCurrentUser } from '@/lib/auth/session';
 import { redirect } from 'next/navigation';
@@ -14,10 +15,11 @@ export async function getProfile(userId: string) {
   return { username: String(rows[0]?.username ?? ''), data: (rows[0]?.data ?? {}) as ProfileData, preferences: (rows[0]?.preferences ?? {}) as Record<string, boolean> };
 }
 
-export async function getExtra(productId: string): Promise<Record<string, unknown>> {
+export const getExtra=cache(async function getExtra(productId: string): Promise<Record<string, unknown>> {
   const rows = await sql`select data from product_details where product_id = ${productId}`;
-  return (rows[0]?.data ?? {}) as Record<string, unknown>;
-}
+  const {pendingRevision:_private,moderation:_review,...published}=(rows[0]?.data??{}) as Record<string,unknown>;
+  return published;
+});
 
 export async function getComments(productId: string) {
   return sql`select id, user_id, author_name, body, created_at from comments where product_id = ${productId} order by created_at desc limit 100`;

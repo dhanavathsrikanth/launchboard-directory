@@ -38,7 +38,23 @@
     ".next-launchboard-dev/types/**/*.ts",
     ".next-launchboard-dev/dev/types/**/*.ts",
     ".next-launchboard-build/types/**/*.ts",
-    ".next-launchboard-build/dev/types/**/*.ts"
+    ".next-launchboard-build/dev/types/**/*.ts",
+    ".next-product-form-dev/types/**/*.ts",
+    ".next-product-form-dev/dev/types/**/*.ts",
+    ".next-launchboard-discussion/types/**/*.ts",
+    ".next-launchboard-discussion/dev/types/**/*.ts",
+    ".next-product-detail-polish/types/**/*.ts",
+    ".next-product-detail-polish/dev/types/**/*.ts",
+    ".next-launchboard-review-build/types/**/*.ts",
+    ".next-launchboard-review-build/dev/types/**/*.ts",
+    ".next-launchboard-admin-dev/types/**/*.ts",
+    ".next-launchboard-admin-dev/dev/types/**/*.ts",
+    ".next-launchboard-admin-build/types/**/*.ts",
+    ".next-launchboard-admin-build/dev/types/**/*.ts",
+    ".next-seo-validation/types/**/*.ts",
+    ".next-seo-validation/dev/types/**/*.ts",
+    ".next-ai-visibility-build/types/**/*.ts",
+    ".next-ai-visibility-build/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

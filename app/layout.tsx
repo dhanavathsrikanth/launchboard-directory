@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import localFont from 'next/font/local';
 import './globals.css';
 import { AppShell } from '@/components/AppShell';
+import { UIProvider } from '@/components/UIProvider';
 import { SITE } from '@/lib/site';
 
 const geistSans = localFont({
@@ -81,8 +82,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   };
 
   return (
-    <html lang="en" className={geistSans.variable}>
-      <body className="min-h-screen overflow-x-hidden bg-gray-50 pb-[calc(5.5rem+env(safe-area-inset-bottom))] antialiased selection:bg-[#1a1a1a] selection:text-white min-[1180px]:pb-0">
+    <html lang="en" data-scroll-behavior="smooth" className={geistSans.variable}>
+      <body className="min-h-screen overflow-x-hidden bg-gray-50 pb-0 antialiased selection:bg-[#1a1a1a] selection:text-white">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd).replace(/</g, '\\u003c') }}
@@ -91,7 +92,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd).replace(/</g, '\\u003c') }}
         />
-        <AppShell>{children}</AppShell>
+        <UIProvider><AppShell>{children}</AppShell></UIProvider>
       </body>
     </html>
   );

@@ -1,6 +1,23 @@
-import { neon } from '@neondatabase/serverless';
+import { neon, neonConfig } from '@neondatabase/serverless';
 import { drizzle } from 'drizzle-orm/neon-http';
 import * as schema from './schema';
+
+// Resilient fetch wrapper with automatic retry for Neon serverless compute cold starts
+if (!neonConfig.fetchFunction) {
+  neonConfig.fetchFunction = async (input: RequestInfo | URL, init?: RequestInit) => {
+    let attempts = 0;
+    while (true) {
+      try {
+        attempts++;
+        return await fetch(input, init);
+      } catch (err) {
+        if (attempts >= 3) throw err;
+        // Wait with exponential backoff while Neon wakes up
+        await new Promise((res) => setTimeout(res, 600 * attempts));
+      }
+    }
+  };
+}
 
 function connectionString(): string {
   const url = process.env.DATABASE_URL;

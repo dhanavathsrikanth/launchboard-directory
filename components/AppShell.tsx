@@ -4,15 +4,18 @@ import { Sidebar } from './Sidebar';
 import { SiteFooter } from './SiteFooter';
 import { BadgeMarquee } from './BadgeMarquee';
 import { getCurrentUser, isAdmin } from '@/lib/auth/session';
+import { sql } from '@/lib/db';
 import { RightRail } from './RightRail';
 import { WebsiteClickTracker } from './ProductTracker';
+import { SiteLayoutSwitch } from './SiteLayoutSwitch';
 
 export async function AppShell({ children }: { children: ReactNode }) {
   const user = await getCurrentUser();
   const admin = isAdmin(user);
+  const unread = user ? Number((await sql`select count(*)::int as count from notifications where user_id=${user.id} and read=false`)[0]?.count ?? 0) : 0;
 
   return (
-    <>
+    <SiteLayoutSwitch adminContent={children}>
       <WebsiteClickTracker />
       <a
         href="#main"
@@ -23,9 +26,9 @@ export async function AppShell({ children }: { children: ReactNode }) {
 
       <SiteHeader user={user} isAdmin={admin} />
 
-      <div className="relative mx-auto flex flex-col overflow-x-clip">
+      <div className="relative mx-auto flex w-full flex-col overflow-x-clip">
         <div className="directory-layout">
-          <Sidebar user={user} isAdmin={admin} />
+          <Sidebar user={user} isAdmin={admin} unreadCount={unread} />
 
           <div className="directory-center">
             <main id="main" className="directory-main">
@@ -38,6 +41,6 @@ export async function AppShell({ children }: { children: ReactNode }) {
         <BadgeMarquee />
         <SiteFooter />
       </div>
-    </>
+    </SiteLayoutSwitch>
   );
 }

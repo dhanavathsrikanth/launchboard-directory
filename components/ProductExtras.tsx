@@ -1,11 +1,24 @@
-import Link from 'next/link';
-import { getExtra,getComments } from '@/lib/directory-data';
+import { getDiscussion } from '@/lib/discussion-data';
 import { getCurrentUser } from '@/lib/auth/session';
-import { CommentForm } from './WorkspaceForms';
-import { Section,EmptyState } from './DirectoryUI';
 import { ProductTracker } from './ProductTracker';
-export async function ProductExtras({id,slug}:{id:string;slug:string}){
- const [data,comments,user]=await Promise.all([getExtra(id),getComments(id),getCurrentUser()]);
- const list=(key:string)=>Array.isArray(data[key])?(data[key] as string[]).filter(v=>typeof v==='string'):[];
- return <><ProductTracker slug={slug}/>{list('screenshots').length>0&&<Section title="Gallery"><div className="flex gap-3 overflow-x-auto px-4">{list('screenshots').filter(s=>/^https?:\/\//.test(s)).map((url,i)=><a href={url} target="_blank" rel="noopener noreferrer" key={url}><img src={url} alt={`Product screenshot ${i+1}`} className="max-h-64 max-w-sm rounded-xl border border-gray-200"/></a>)}</div></Section>}{['problem','solution','unique'].some(k=>data[k])&&<Section title="Overview">{[['problem','Problem'],['solution','Solution'],['unique','What makes it different']].map(([k,t])=>data[k]?<div key={k} className="my-5"><h3 className="text-sm font-semibold">{t}</h3><p className="muted mt-2 whitespace-pre-line">{String(data[k])}</p></div>:null)}</Section>}{['platforms','tags','tech','alternatives','audience','useCases'].filter(k=>list(k).length).map(key=><Section key={key} title={({platforms:'Platforms',tags:'Tags',tech:'Built with',alternatives:'Alternative to',audience:'Built for',useCases:'Use cases'} as Record<string,string>)[key]}><div className="flex gap-2 flex-wrap">{list(key).map(t=><Link className="pill" key={t} href={key==='audience'||key==='useCases'?`/products?q=${encodeURIComponent(t)}`:`/${key==='platforms'?'platform':key}/${t.toLowerCase().replace(/[^a-z0-9]+/g,'-')}`}>{t}</Link>)}</div></Section>)}<Section title="Discussion" id="comments">{user?<CommentForm productId={id}/>:<div className="my-5"><Link className="button-secondary" href={`/auth/sign-in?next=/products/${slug}%23comments`}>Sign in to join the discussion</Link></div>}{comments.length?comments.map(c=><article key={String(c.id)} className="border-t border-gray-200 py-5"><div className="flex justify-between"><strong className="text-xs">{String(c.author_name)}</strong><time className="text-[10px] text-gray-400">{new Date(String(c.created_at)).toLocaleDateString('en-US')}</time></div><p className="text-sm leading-7 text-gray-600 mt-2 whitespace-pre-line">{String(c.body)}</p></article>):<EmptyState title="Start the conversation" description="Ask the maker a question or share your experience."/>}</Section></>;
+import { ProductDiscussion } from './ProductDiscussion';
+import { getComments } from '@/lib/directory-data';
+import { CommentForm } from './WorkspaceForms';
+import styles from './ProductDetail.module.css';
+import Link from 'next/link';
+import { productLaunchIsOpen } from '@/lib/db/launch-capacity';
+
+export async function ProductExtras({id,slug,website}:{id:string;slug:string;website?:string}) {
+  if(!await productLaunchIsOpen(id))return <><ProductTracker slug={slug} website={website}/><section className={styles.section} id="comments"><h2>Discussion opens on launch day</h2><p>Come back when this product’s launch week starts, Monday at 00:00 UTC.</p></section></>;
+  const user=await getCurrentUser();
+  try {
+    const data=await getDiscussion(id,user?.id ?? null);
+    return <><ProductTracker slug={slug} website={website}/><ProductDiscussion key={id} productId={id} slug={slug} initial={data} user={user?{id:user.id,name:user.name}:null}/></>;
+  } catch(error) {
+    // Keep existing discussions available while the additive migration awaits approval.
+    const failure=error as {code?:string;cause?:{code?:string}};
+    if(!['42P01','42703'].includes(failure.code ?? failure.cause?.code ?? ''))throw error;
+    const comments=await getComments(id);
+    return <><ProductTracker slug={slug} website={website}/><section className={styles.section} id="comments"><h2>Discussion</h2>{user?<CommentForm productId={id}/>:<Link className={styles.secondary} href={`/auth/sign-in?next=${encodeURIComponent(`/products/${slug}#comments`)}`}>Sign in to join the discussion</Link>} {comments.map(comment=><article key={String(comment.id)} className={styles.review}><strong>{String(comment.author_name)}</strong><p>{String(comment.body)}</p></article>)}</section></>;
+  }
 }

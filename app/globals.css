@@ -1,4 +1,6 @@
 @import 'tailwindcss';
+@import './ui-theme.css';
+@import './site-ui.css';
 .answer-summary{padding:22px 24px;background:#f0f5ff;border-left:3px solid #245adc;border-radius:0 12px 12px 0;margin:4px 0 26px}.content-copy .answer-summary p{margin-bottom:0;color:#40546e}.guide-contents{padding:20px;border:1px solid #e0e7f0;border-radius:12px;margin:20px 0 28px}.guide-contents strong{font-size:12px;color:#263b59}.content-copy .guide-contents ul{margin:10px 0 0}.guide-contents a{font-size:12px}.content-copy section[id]{scroll-margin-top:100px}.guide-steps{list-style:decimal;padding-left:20px;font-size:13px;line-height:1.9}.guide-steps li{padding:5px 0}.content-copy h2{scroll-margin-top:100px}
 .asset-workbench>label{width:100%}
 .directory-form.asset-workbench{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 24px;align-items:start}.asset-workbench>.tool-intro{grid-column:1/-1}.asset-workbench>label,.asset-workbench>.asset-palettes,.asset-workbench>.form-error{grid-column:1}.asset-workbench>.asset-result{grid-column:2;grid-row:2/span 7;min-width:0;position:sticky;top:90px}.asset-workbench .asset-preview{min-height:210px}.asset-workbench .asset-downloads button{padding:8px 10px;font-size:10px}.asset-workbench .tool-output-heading h2{font-size:14px}.asset-workbench .tool-output-heading{margin-bottom:14px}.asset-workbench .asset-preview.is-favicon img{width:130px}
@@ -70,6 +72,8 @@ body {
 }
 
 :root { --ink:#141b29; --muted:#78808c; --line:#e6e9ed; --paper:#f8f9fb; --accent:#141b29; --gold:#f5b33d; }
+:root { --site-heading-size:29px; --site-heading-weight:650; --site-heading-tracking:-1.2px; --site-heading-leading:1.2; --site-description-size:13px; --site-description-leading:1.75; }
+@media(max-width:640px){:root{--site-heading-size:26px}}
 body { color:var(--ink); background:var(--paper); font-size:14px; }
 .directory-layout{width:100%;min-width:0;max-width:1600px;margin:auto;display:block;padding:0 20px}
 .directory-center{min-width:0;min-height:75vh;padding-top:110px}
@@ -77,8 +81,8 @@ body { color:var(--ink); background:var(--paper); font-size:14px; }
 .directory-header{position:fixed;top:0;left:0;right:0;padding:20px 24px;z-index:50;background:rgba(248,249,251,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .directory-sidebar,.right-rail{display:none}
 .page-heading{display:flex;gap:20px;justify-content:space-between;align-items:flex-start;padding:4px 28px 28px;border-bottom:1px solid var(--line)}
-.page-heading h1{font-size:29px;font-weight:650;letter-spacing:-1.2px;line-height:1.2}
-.page-heading p{color:var(--muted);font-size:13px;line-height:1.75;margin-top:8px;max-width:620px}
+.page-heading h1{font-size:var(--site-heading-size);font-weight:var(--site-heading-weight);letter-spacing:var(--site-heading-tracking);line-height:var(--site-heading-leading)}
+.page-heading p{color:var(--muted);font-size:var(--site-description-size);line-height:var(--site-description-leading);margin-top:8px;max-width:620px}
 .directory-section{border-bottom:1px solid var(--line);padding:24px 0}
 .section-label{font-size:10px;font-weight:650;letter-spacing:1.1px;text-transform:uppercase;color:#87909c;margin-bottom:16px}
 .directory-section>.section-label{padding:0 28px}
@@ -106,7 +110,7 @@ body { color:var(--ink); background:var(--paper); font-size:14px; }
 @media(min-width:1600px){.directory-header{width:800px;left:calc(50% - 400px);right:auto}}
 @media(max-width:640px){.form-grid,.hub-grid,.plan-grid{grid-template-columns:1fr}.directory-layout{padding:0 12px}.page-heading{padding:4px 16px 24px;flex-wrap:wrap}.page-heading h1{font-size:26px}.directory-form,.content-copy,.onboarding{padding:22px 16px}.link-row{padding:18px 16px}.stat-grid>div{padding:18px 8px}.stat-grid dt{font-size:8px}.stat-grid dd{font-size:22px}.plan-grid{padding:18px 16px}.directory-center #main>div:not(.full-width-page){padding-left:4px;padding-right:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.badge-marquee-track{animation:none}*,*:before,*:after{transition:none!important}}
-.directory-footer{max-width:1440px;margin:60px auto 0;padding:36px 30px 30px;border-top:1px dashed #d8dfe8;background:linear-gradient(180deg,#f6f8fa,transparent)}
+.directory-footer{width:100%;max-width:1440px;margin:60px auto 0;padding:36px 30px 30px;border-top:1px dashed #d8dfe8;background:linear-gradient(180deg,#f6f8fa,transparent)}
 
 /* Maker workspace: shared panels, progress and compact action cards. */
 .workspace-page{padding-bottom:24px}.workspace-inset{padding-left:28px;padding-right:28px}.workspace-tabs{display:flex;flex-wrap:wrap;gap:6px;padding:18px 28px;border-bottom:1px solid var(--line)}.workspace-tabs a{display:flex;gap:7px;align-items:center;border:1px solid transparent;padding:7px 10px;border-radius:9px;font-size:11px;color:var(--muted)}.workspace-tabs a span{font-size:10px;opacity:.7}.workspace-tabs a[aria-current=page]{background:#151d2b;color:white}.workspace-tabs a:hover{border-color:var(--line)}
@@ -123,3 +127,12 @@ body { color:var(--ink); background:var(--paper); font-size:14px; }
 
 /* Home shell: middle and right columns share the sidebar type scale. */
 @media (min-width: 1180px){.rail-discover .section-label{font-weight:600;letter-spacing:.05em;color:#9ca3af}.rail-product strong,.promoted-card h3,.rail-discover>a{line-height:20px}}
+
+/* Shared desktop panels follow the launch page's three-column layout. */
+@media(min-width:1180px){.directory-layout{grid-template-columns:24% 52% 24%}.directory-header{left:24%;right:24%;padding-inline:30px}.directory-center{border-color:#e1e5eb}}
+@media(min-width:1600px){.directory-header{width:832px;left:calc(50% - 416px);right:auto}}
+
+/* The homepage feed begins directly beneath its header, edge to edge. */
+body:has(.home-feed) .directory-main{padding-top:0}
+@media(min-width:1180px){body:has(.home-feed) .directory-center{padding-top:80px}body:has(.home-feed) .directory-header{height:80px;padding-top:24px;padding-bottom:20px}body:has(.home-feed) .sidebar-body nav a[href="/dashboard/directory-submissions"]{display:none}body:has(.home-feed) .sidebar-body nav a[aria-current=page]{background:transparent;box-shadow:none}body:has(.home-feed) .sidebar-body nav a:hover{background:#eef0f3}}
+@media(max-width:1179px){body:has(.home-feed) .directory-center{padding-top:90px}body:has(.home-feed) .directory-layout{padding-inline:0}}

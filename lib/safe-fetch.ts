@@ -16,7 +16,7 @@ export async function publicHost(host:string){
  // Prefer a native IPv4 answer when DNS64 also supplies synthesized IPv6.
  return addresses.find(address=>address.family===4) ?? addresses[0];
 }
-export async function safeFetch(value:string,redirects=0,options:{timeout?:number;maxBytes?:number;freshTLS?:boolean}={}):Promise<FetchResult>{
+export async function safeFetch(value:string,redirects=0,options:{timeout?:number;maxBytes?:number;freshTLS?:boolean;binary?:boolean}={}):Promise<FetchResult>{
  const url=new URL(/^https?:\/\//i.test(value)?value:'https://'+value);
  if(url.protocol!=='https:'||url.username||url.password||(url.port&&url.port!=='443'))throw new Error('Use a public HTTPS URL on the standard port.');
  const address=await publicHost(url.hostname);
@@ -25,7 +25,7 @@ export async function safeFetch(value:string,redirects=0,options:{timeout?:numbe
   const req=request(url,{method:'GET',agent:options.freshTLS?new Agent({keepAlive:false,maxCachedSessions:0}):undefined,headers:{'user-agent':'LaunchboardTools/1.0','accept':'text/html,application/xml,text/plain,application/json','accept-encoding':'identity'},lookup:((_host:unknown,options:unknown,callback:Function)=>{if((options as {all?:boolean})?.all)callback(null,[address]);else callback(null,address.address,address.family);}) as RequestOptions['lookup']},res=>{
    const chunks:Buffer[]=[];let bytes=0;const cert=(res.socket as TLSSocket).getPeerCertificate();const certificate=cert?.valid_to?{subject:String(cert.subject?.CN??'Unknown'),issuer:String(cert.issuer?.CN??'Unknown'),validFrom:cert.valid_from,validTo:cert.valid_to,daysRemaining:Math.floor((Date.parse(cert.valid_to)-Date.now())/86400000),subjectAltName:cert.subjectaltname??''}:undefined;
    res.on('data',(chunk:Buffer)=>{bytes+=chunk.length;if(bytes>(options.maxBytes??2_000_000)){req.destroy(new Error('This response is too large. Try a smaller page or file.'));return;}chunks.push(chunk);});
-   res.on('end',()=>{try{let body=Buffer.concat(chunks);if(res.headers['content-encoding']==='gzip'||url.pathname.endsWith('.gz'))body=gunzipSync(body,{maxOutputLength:options.maxBytes??2_000_000});resolve({status:res.statusCode??0,headers:res.headers,body:body.toString('utf8'),certificate});}catch{reject(new Error('The compressed response could not be read within the size limit.'));}});res.on('error',reject);
+   res.on('end',()=>{try{let body=Buffer.concat(chunks);if(res.headers['content-encoding']==='gzip'||url.pathname.endsWith('.gz'))body=gunzipSync(body,{maxOutputLength:options.maxBytes??2_000_000});resolve({status:res.statusCode??0,headers:res.headers,body:body.toString(options.binary?'base64':'utf8'),certificate});}catch{reject(new Error('The compressed response could not be read within the size limit.'));}});res.on('error',reject);
   });
   req.setTimeout(options.timeout??8000,()=>req.destroy(new Error('The website did not respond within the time limit.')));req.on('error',reject);req.end();
  });

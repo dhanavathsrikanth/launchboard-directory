@@ -1,3 +1,4 @@
+import { PageBreadcrumbs } from '@/components/PageBreadcrumbs';
 import {pageMetadata} from '@/lib/seo';
 import type { Metadata } from 'next';
 import { SITE } from '@/lib/site';
@@ -10,6 +11,7 @@ export const metadata=pageMetadata('Privacy policy','What data Launchboard store
 export default function PrivacyPage() {
   return (
     <div className="pt-6 max-w-2xl min-[1180px]:pt-0">
+      <PageBreadcrumbs title="Privacy policy"/>
       <h1 className="text-2xl font-semibold tracking-tight text-gray-900">Privacy Policy</h1>
       <p className="mt-2 text-xs text-gray-400">Last updated: {new Date().getFullYear()}</p>
 

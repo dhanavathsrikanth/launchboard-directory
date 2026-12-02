@@ -1,0 +1,19 @@
+.sidebar :global(.sidebar-body){padding:0 16px;margin-top:30px;top:30px;max-height:calc(100vh - 46px)}
+.sidebar hr{border-color:#e7e9ed}
+.sidebar nav{gap:16px}
+.sidebar nav>div+div{border-top:1px solid #e7e9ed;padding-top:14px}
+.sidebar nav>div>p{font-size:10px;letter-spacing:.025em;padding-bottom:6px}
+.sidebar nav a{height:36px;min-height:36px;padding:6px 12px;font-size:14px;font-weight:400;border-radius:8px;gap:14px;box-shadow:none}
+.sidebar :global(.sidebar-body) nav a[aria-current=page]{background:#eef0f3;box-shadow:none;color:#17202e}
+.sidebar nav a>svg:last-child{display:none}
+.sidebar nav a:hover{background:#eef0f3;box-shadow:none;--tw-ring-shadow:0 0 #0000}
+.sidebar nav a:focus-visible,.directoryCard a:focus-visible{outline:2px solid #078ec4;outline-offset:3px}
+.directoryCard{padding:13px 12px 12px;border:1px solid #e0e8e6;border-radius:16px;background:linear-gradient(120deg,#e8f5f0,#f1f8f7);box-shadow:0 2px 4px #17212b08}
+.cardTop{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:12px}
+.cardTop>span{display:grid;place-items:center;width:34px;height:34px;background:#fff;border:1px solid #edf1f0;border-radius:10px;color:#3b9f82;box-shadow:0 2px 4px #17212b05}
+.cardTop .visit{display:inline-flex;align-items:center;gap:3px;background:#121c2b;color:white;border-radius:8px;font-size:10px;padding:5px 8px;box-shadow:0 2px 3px #17212b10}
+.directoryCard h2{font-size:13px;font-weight:600;color:#263443;line-height:20px}
+.directoryCard p{font-size:12px;color:#71808b;line-height:1.65;margin-top:3px}
+.cardLinks{border-top:1px solid #d7e3df;margin-top:12px;padding-top:9px;display:grid;gap:7px}
+.cardLinks a{display:flex;align-items:center;gap:4px;font-size:11px;color:#647480;line-height:1.4}
+.cardLinks a:hover{color:#172c28}

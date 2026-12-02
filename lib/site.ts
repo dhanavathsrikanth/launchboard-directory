@@ -8,7 +8,7 @@ import {publicSiteConfig} from './site-config';
 
 export type PricingType = 'free' | 'freemium' | 'paid' | 'open_source';
 
-const siteConfig=publicSiteConfig({NEXT_PUBLIC_SITE_URL:process.env.NEXT_PUBLIC_SITE_URL,SITE_INDEXING:process.env.SITE_INDEXING,VERCEL_ENV:process.env.VERCEL_ENV});
+const siteConfig=publicSiteConfig({NEXT_PUBLIC_SITE_URL:process.env.NEXT_PUBLIC_SITE_URL,SITE_INDEXING:process.env.SITE_INDEXING,VERCEL_ENV:process.env.VERCEL_ENV,NODE_ENV:process.env.NODE_ENV});
 
 export const SITE = {
   name: 'Launchboard',
@@ -62,6 +62,8 @@ export const SIDEBAR_NAV: NavGroup[] = [
     links: [
       { label: 'Home', href: '/' },
       { label: 'All products', href: '/products' },
+      { label: 'Compare', href: '/compare' },
+      { label: 'Newsletter', href: '/newsletter' },
       { label: 'Directories', href: '/directories' },
       { label: 'Pricing', href: '/pricing' },
     ],
@@ -86,6 +88,8 @@ export const FOOTER_COLUMNS: NavGroup[] = [
     links: [
       { label: 'This week', href: '/' },
       { label: 'All products', href: '/products' },
+      { label: 'Compare products', href: '/compare' },
+      { label: 'Curated Newsletter', href: '/newsletter' },
       { label: 'Categories', href: '/categories' },
     ],
   },

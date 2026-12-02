@@ -1,3 +1,8 @@
+import { after } from 'next/server';
+import {getPublicProduct} from '@/lib/public-products';
+import {productMarkdown} from '@/lib/product-facts';
+import { classifyMachineEndpoint } from '@/lib/agent-telemetry';
+import { clientKeyFromHeaders, recordAgentHit } from '@/lib/agent-telemetry-db';
 import {posts} from '@/lib/resources';
 import {absoluteUrl} from '@/lib/seo';
 import { getProductBySlug, getReviews } from '@/lib/db/queries';
@@ -10,12 +15,13 @@ export const dynamic = 'force-dynamic';
  * agents fetch instead of scraping the HTML.
  */
 export async function GET(
-  _request: Request,
+  request: Request,
   { params }: { params: Promise<{ slug: string }> },
 ) {
   const { slug } = await params;
-  if(slug.startsWith('blog--')){const post=posts.find(p=>p.slug===slug.slice(6));if(!post)return new Response('Not found',{status:404});const canonical=absoluteUrl('/blog/'+post.slug);const text=['# '+post.title,'','> '+post.description,'','Canonical: '+canonical,...(post.updated?['Updated: '+post.updated]:[]),'',post.answer??'',...post.sections.flatMap(([h,p])=>['','## '+h,'',p]),...(post.faqs??[]).flatMap(([q,a])=>['','## '+q,'',a]),'',...(post.related??[]).map(r=>'- ['+r.label+']('+absoluteUrl(r.href)+')')].join('\n');return new Response(text,{headers:{'content-type':'text/markdown; charset=utf-8','link':'<'+canonical+'>; rel="canonical"','x-robots-tag':'index, follow','cache-control':'public, max-age=0, s-maxage=300'}});}
-  const product = await getProductBySlug(slug);
+  if(slug.startsWith('blog--')){const post=posts.find(p=>p.slug===slug.slice(6));if(!post)return new Response('Not found',{status:404});const canonical=absoluteUrl('/blog/'+post.slug);const text=['# '+post.title,'','> '+post.description,'','Canonical: '+canonical,...(post.updated?['Updated: '+post.updated]:[]),'',post.answer??'',...post.sections.flatMap(([h,p])=>['','## '+h,'',p]),...(post.faqs??[]).flatMap(([q,a])=>['','## '+q,'',a]),'',...(post.related??[]).map(r=>'- ['+r.label+']('+absoluteUrl(r.href)+')')].join('\n');return new Response(text,{headers:{'content-type':'text/markdown; charset=utf-8','link':'<'+canonical+'>; rel="canonical"','x-robots-tag':SITE.indexable?'index, follow':'noindex, follow','cache-control':'public, max-age=0, s-maxage=300'}});}
+  const data=await getPublicProduct(slug);
+  const product=data?.product;
 
   if (!product) {
     return new Response('# Not found\n\nNo product with that slug exists.', {
@@ -24,50 +30,18 @@ export async function GET(
     });
   }
 
-  const reviews = await getReviews(product.id);
-
-  const lines = [
-    `# ${product.name}`,
-    '',
-    `> ${product.tagline}`,
-    '',
-    `- Website: ${product.website}`,
-    `- Upvotes: ${product.upvotes}`,
-    `- Reviews: ${product.reviewCount}`,
-    `- Rating: ${product.reviewCount > 0 ? product.reviewRatingAvg.toFixed(1) : 'n/a'}`,
-    `- Pricing: ${PRICING_LABEL[product.pricingType]}`,
-    `- Categories: ${product.categories.join(', ') || 'none'}`,
-    `- Launch week: ${product.launchWeek || 'unlaunched'}`,
-    `- Rank: ${product.rank}`,
-    `- Canonical: ${SITE.url}/products/${product.slug}`,
-    '',
-    '## About',
-    '',
-    product.description ?? `${product.name} is ${product.tagline.replace(/\.$/, '')}.`,
-    '',
-  ];
-
-  if (reviews.length > 0) {
-    lines.push('## Reviews', '');
-    for (const review of reviews) {
-      lines.push(`### ${review.rating}/5 — ${review.authorName}`, '', review.body, '');
-    }
+  const reviews=await getReviews(product.id,undefined,0,20);
+  const cls=classifyMachineEndpoint('markdown',request.headers.get('user-agent'),request.headers.get('accept'));
+  if(!cls.skip){
+    const clientKey=clientKeyFromHeaders(request.headers);
+    after(()=>recordAgentHit({productId:product.id,channel:'markdown',family:cls.family,intent:cls.intentClass==='crawler_index'?'crawler_index':'direct_read',clientKey}));
   }
-
-  lines.push(
-    '## Links',
-    '',
-    `- Product page: ${SITE.url}/products/${product.slug}`,
-    `- Reviews: ${SITE.url}/products/${product.slug}/reviews`,
-    `- Board: ${SITE.url}/`,
-    '',
-  );
-
-  return new Response(lines.join('\n'), {
+  const text=productMarkdown(data!.facts)+(reviews.length?'\n## Community reviews\n\n'+reviews.map(r=>`### ${r.rating}/5 — ${r.authorName}\n\n${r.body}\n`).join('\n')+`\n[Read all reviews](${data!.facts.url}/reviews)\n`:'');
+  return new Response(text, {
     headers: {
       'content-type': 'text/markdown; charset=utf-8',
       'link': '<'+absoluteUrl('/products/'+product.slug)+'>; rel="canonical"',
-      'x-robots-tag': 'index, follow',
+      'x-robots-tag': SITE.indexable?'index, follow':'noindex, follow',
       'cache-control': 'public, max-age=0, s-maxage=60, stale-while-revalidate=300',
     },
   });

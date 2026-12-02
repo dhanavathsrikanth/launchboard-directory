@@ -1,3 +1,4 @@
+import { PageBreadcrumbs } from '@/components/PageBreadcrumbs';
 import {pageMetadata} from '@/lib/seo';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -14,6 +15,7 @@ export default async function AboutPage() {
 
   return (
     <div className="pt-6 min-[1180px]:pt-0">
+      <PageBreadcrumbs title="About"/>
       <h1 className="text-2xl font-semibold tracking-tight text-gray-900">About {SITE.name}</h1>
       <p className="mt-3 max-w-2xl text-sm leading-relaxed text-gray-600">
         {SITE.name} is a weekly launch board for indie makers. Products are submitted by their

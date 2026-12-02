@@ -1,3 +1,5 @@
+import { PageHeading } from '@/components/DirectoryUI';
+import { Card } from '@/components/ui/card';
 import type { Metadata } from 'next';
 import {pageMetadata} from '@/lib/seo';
 import Link from 'next/link';
@@ -8,18 +10,22 @@ import { removeReview } from '@/lib/actions/reviews';
 import { getCurrentUser } from '@/lib/auth/session';
 import { getProductBySlug, getReviews } from '@/lib/db/queries';
 import { SITE } from '@/lib/site';
+import { hasLaunchStarted } from '@/lib/launch-policy';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({
-  params,
+  params,searchParams,
 }: {
+  searchParams:Promise<{page?:string}>;
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const page=Math.max(1,Math.min(10000,parseInt((await searchParams).page??'1')||1));
   const product = await getProductBySlug(slug);
-  if (!product) return { title: 'Product not found' };
-  return pageMetadata(`Reviews for ${product.name}`,`Read and write reviews for ${product.name} on ${SITE.name}.`,`/products/${product.slug}/reviews`);
+  if (!product) notFound();
+  const metadata=pageMetadata(`Reviews for ${product.name}`,`Read and write reviews for ${product.name} on ${SITE.name}.`,`/products/${product.slug}/reviews${page>1?'?page='+page:''}`);
+  return product.reviewCount?metadata:{...metadata,robots:{index:false,follow:true},alternates:{canonical:`/products/${product.slug}`}};
 }
 
 export default async function ReviewsPage({
@@ -27,40 +33,23 @@ export default async function ReviewsPage({
   searchParams,
 }: {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ posted?: string }>;
+  searchParams: Promise<{ posted?: string;page?:string }>;
 }) {
   const { slug } = await params;
-  const { posted } = await searchParams;
+  const { posted,page:pageValue } = await searchParams;
+  const page=Math.max(1,Math.min(10000,parseInt(pageValue??'1')||1));
 
   const user = await getCurrentUser();
   const product = await getProductBySlug(slug, user?.id);
   if (!product) notFound();
 
-  const reviews = await getReviews(product.id, user?.id);
+  const reviews = await getReviews(product.id, user?.id,(page-1)*20,21);
+  const hasMore=reviews.length>20;reviews.splice(20);
   const mine = reviews.find((review) => review.isMine);
 
   return (
-    <div className="pt-6 min-[1180px]:pt-0">
-      <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-1.5 text-xs text-gray-400">
-        <Link href="/products" className="transition-colors hover:text-gray-700">
-          Products
-        </Link>
-        <span>/</span>
-        <Link href={`/products/${product.slug}`} className="transition-colors hover:text-gray-700">
-          {product.name}
-        </Link>
-        <span>/</span>
-        <span className="text-gray-600">Reviews</span>
-      </nav>
-
-      <h1 className="text-2xl font-semibold tracking-tight text-gray-900">
-        Reviews for {product.name}
-      </h1>
-      <p className="mt-2 text-sm text-gray-600">
-        {product.reviewCount > 0
-          ? `${product.reviewCount} review${product.reviewCount === 1 ? '' : 's'} · ${product.reviewRatingAvg.toFixed(1)} average rating`
-          : 'No reviews yet — be the first to write one.'}
-      </p>
+    <div className="full-width-page">
+      <PageHeading title={`Reviews for ${product.name}`} description={product.reviewCount > 0 ? `${product.reviewCount} ${product.reviewCount === 1 ? 'review' : 'reviews'} · ${product.reviewRatingAvg.toFixed(1)} average rating` : 'No reviews yet. Share your experience to help other makers.'}/>
 
       {posted ? (
         <p
@@ -71,12 +60,12 @@ export default async function ReviewsPage({
         </p>
       ) : null}
 
-      <div id="write" className="mt-6 rounded-2xl border border-gray-200 bg-white/70 p-5 sm:p-7">
+      <Card id="write" className="mx-5 mb-6 gap-0 rounded-xl border-slate-200 bg-white p-5 shadow-none sm:mx-7 sm:p-7">
         <h2 className="text-lg font-semibold tracking-tight text-gray-900">
           {mine ? 'Your review' : 'Write a review'}
         </h2>
 
-        {user ? (
+        {!hasLaunchStarted(product.launchWeek)?<p className="mt-4 text-sm text-gray-600">Reviews open when this product’s launch week starts, Monday at 00:00 UTC.</p>:user ? (
           <ReviewForm
             productId={product.id}
             slug={product.slug}
@@ -96,9 +85,9 @@ export default async function ReviewsPage({
             </Link>
           </div>
         )}
-      </div>
+      </Card>
 
-      <section className="mt-6">
+      <section className="mt-6 px-5 sm:px-7">
         <h2 className="text-lg font-semibold tracking-tight text-gray-900">All reviews</h2>
         {reviews.length === 0 ? (
           <p className="mt-3 text-sm text-gray-500">Nothing here yet.</p>
@@ -147,6 +136,7 @@ export default async function ReviewsPage({
             ))}
           </ul>
         )}
+        <nav aria-label="Review pages" className="my-6 flex justify-between text-sm">{page>1?<Link href={`?page=${page-1}`}>← Previous reviews</Link>:<span/>}{hasMore&&<Link href={`?page=${page+1}`}>More reviews →</Link>}</nav>
       </section>
     </div>
   );

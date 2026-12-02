@@ -1,4 +1,5 @@
 'use client';
+import { Button } from '@/components/ui/button';
 
 import { useEffect, useRef } from 'react';
 import Link from 'next/link';
@@ -42,14 +43,16 @@ export function WeekTabs({
   return (
     <div className="relative border-y border-dashed border-gray-200 bg-gray-50/85 backdrop-blur">
       <div className="flex items-center gap-1 px-1 py-2">
-        <button
+        <Button
+          variant="ghost"
+          size="icon-sm"
           type="button"
           onClick={() => nudge(-1)}
           aria-label="Earlier weeks"
           className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-900"
         >
           <Icon name="chevronLeft" className="h-4 w-4" />
-        </button>
+        </Button>
 
         <div ref={trackRef} className="no-scrollbar flex flex-1 items-center gap-1 overflow-x-auto">
           {weeks.map((week) => {
@@ -72,14 +75,16 @@ export function WeekTabs({
           })}
         </div>
 
-        <button
+        <Button
+          variant="ghost"
+          size="icon-sm"
           type="button"
           onClick={() => nudge(1)}
           aria-label="Later weeks"
           className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-900"
         >
           <Icon name="chevronRight" className="h-4 w-4" />
-        </button>
+        </Button>
       </div>
       <span className="sr-only">{label}</span>
     </div>

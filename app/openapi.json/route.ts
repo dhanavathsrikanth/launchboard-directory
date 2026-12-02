@@ -26,6 +26,7 @@ export async function GET() {
           description: 'Returns approved launches ordered by lifetime upvotes.',
           parameters: [
             { name: 'q', in: 'query', schema: { type: 'string' }, description: 'Free-text search over name, tagline and category.' },
+            {name:'offset',in:'query',schema:{type:'integer',minimum:0,default:0},description:'Continue at nextOffset from the previous response.'},
             { name: 'category', in: 'query', schema: { type: 'string' }, description: 'Category slug.' },
             {
               name: 'limit',
@@ -44,6 +45,7 @@ export async function GET() {
                       site: { type: 'string' },
                       url: { type: 'string', format: 'uri' },
                       count: { type: 'integer' },
+                      hasMore:{type:'boolean'},nextOffset:{type:['integer','null']},
                       categories: {
                         type: 'array',
                         items: {
@@ -100,7 +102,8 @@ export async function GET() {
             categories: { type: 'array', items: { type: 'string' } },
             upvotes: { type: 'integer' },
             reviews: { type: 'integer' },
-            rating: { type: 'number' },
+            rating: { type: ['number','null'],description:'Null when there are no reviews.' },
+            description:{type:'string'},platforms:{type:'array',items:{type:'string'}},audience:{type:'array',items:{type:'string'}},useCases:{type:'array',items:{type:'string'}},alternatives:{type:'array',items:{type:'string'}},updatedAt:{type:'string',format:'date-time'},publishedAt:{type:'string',format:'date-time'},source:{type:'string'},startingPrice:{type:['number','null']},currency:{type:['string','null']},
             premium: { type: 'boolean' },
             launchWeek: { type: 'string', example: '2026-W43' },
             url: { type: 'string', format: 'uri' },

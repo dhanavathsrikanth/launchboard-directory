@@ -2,6 +2,7 @@ import {decodeHtml} from './seo-audit';
 
 export function escapeMarkup(value:string){return value.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));}
 export function badgeMarkup(name:string,listing:string,badge:string){return `<a href="${escapeMarkup(listing)}" target="_blank" rel="noopener noreferrer"><img src="${escapeMarkup(badge)}" alt="${escapeMarkup(name)} on Launchboard" width="220" height="56" /></a>`;}
+export function badgeMarkupVariant(name:string,listing:string,badge:string,width=250,height=56){return `<a href="${escapeMarkup(listing)}" target="_blank" rel="noopener noreferrer"><img src="${escapeMarkup(badge)}" alt="${escapeMarkup(name)} on Launchboard" width="${width}" height="${height}" /></a>`;}
 function attr(tag:string,key:string){const m=new RegExp(`(?:\\s|^)${key}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`,'i').exec(tag);return decodeHtml(m?.[1]??m?.[2]??m?.[3]??'');}
 function destination(value:string,base:string){try{const u=new URL(value,base);if(!['http:','https:'].includes(u.protocol)||u.username||u.password)return '';return u.origin+u.pathname.replace(/\/+$/,'');}catch{return '';}}
 export function inspectBacklink(html:string,pageUrl:string,listingUrl:string,robotsHeader=''){

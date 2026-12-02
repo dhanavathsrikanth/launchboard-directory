@@ -3,10 +3,11 @@ import {pageMetadata} from '@/lib/seo';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Leaderboard } from '@/components/Leaderboard';
+import { WeekResetCountdown } from '@/components/WeekResetCountdown';
 import { getCurrentUser } from '@/lib/auth/session';
 import { getBoard, getWeekList } from '@/lib/db/queries';
 import { SITE } from '@/lib/site';
-import { shiftWeek, weekLongLabel, weekRange, weekPath, type Week } from '@/lib/weeks';
+import { isWeekClosed, shiftWeek, weekLongLabel, weekRange, weekPath, weekStart, type Week } from '@/lib/weeks';
 
 export const dynamic = 'force-dynamic';
 
@@ -52,12 +53,19 @@ export default async function WeekPage({
 
   const previous = shiftWeek(parsed, -1);
   const next = shiftWeek(parsed, 1);
+  const closed = isWeekClosed(parsed.year, parsed.week);
+  const weekEndIso = weekStart(next).toISOString();
+  const totalUpvotes = products.reduce((sum, p) => sum + p.upvotes, 0);
 
   return (
     <div className="pt-6 min-[1180px]:pt-0">
-      <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-1.5 text-xs text-gray-400">
+      <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-1.5 text-xs text-gray-400">
         <Link href="/" className="transition-colors hover:text-gray-700">
           This week
+        </Link>
+        <span>/</span>
+        <Link href="/week" className="transition-colors hover:text-gray-700">
+          Archives
         </Link>
         <span>/</span>
         <span className="text-gray-600">{weekLongLabel(parsed)}</span>
@@ -65,12 +73,22 @@ export default async function WeekPage({
 
       <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight text-gray-900">
-            {weekLongLabel(parsed)}
-          </h1>
-          <p className="mt-1 text-sm text-gray-500">{weekRange(parsed)}</p>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <h1 className="text-2xl font-semibold tracking-tight text-gray-900">
+              {weekLongLabel(parsed)}
+            </h1>
+            <WeekResetCountdown
+              targetIso={weekEndIso}
+              closed={closed}
+              closedClassName="inline-flex items-center gap-1 rounded-full border border-gray-200 bg-gray-100 px-2.5 py-0.5 text-[10px] font-semibold text-gray-600"
+              liveClassName="inline-flex items-center gap-1 rounded-full border border-blue-200 bg-blue-50 px-2.5 py-0.5 text-[10px] font-semibold text-blue-700"
+            />
+          </div>
+          <p className="mt-1 text-sm text-gray-500">
+            {weekRange(parsed)} · {products.length} {products.length === 1 ? 'launch' : 'launches'} · {totalUpvotes} votes
+          </p>
         </div>
-        <div className="flex items-center gap-2 text-sm">
+        <div className="flex flex-wrap items-center gap-2 text-sm">
           <Link
             href={weekPath(previous)}
             className="rounded-lg border border-gray-200 bg-white px-2.5 py-1.5 text-xs font-medium text-gray-700 transition-colors hover:bg-gray-50"

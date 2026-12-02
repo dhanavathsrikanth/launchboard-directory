@@ -33,8 +33,11 @@ export const directories=[
 
 export const faq=[
  ['What is Launchboard?','A weekly product launch board for indie makers. Submit a product, collect community feedback, and keep a public product page after launch week.'],
- ['How do I launch a product?','Sign in, open New launch, and add your product details. Save a draft while you prepare, or submit it for moderation. Approved products appear on the weekly board.'],
+ ['How do I launch a product?','Sign in, open New launch, add your product details and choose a preferred launch week. Save a draft or submit for moderation. Approval confirms your board placement; full or elapsed weeks move to the next available week.'],
+ ['How many free products can launch each week?','The directory has 25 free launch slots per ISO week across all makers. Weeks run Monday–Sunday in UTC. Slots are confirmed at approval, not when saving a draft or submitting for review. Verified Premium listings do not consume free slots.'],
+ ['When does a scheduled launch open?','Your product page becomes public after approval. Voting, comments and reviews open when its launch week starts on Monday at 00:00 UTC. Your listing remains available after launch week.'],
  ['Is a launch free?','Yes. A standard launch includes a product page, community voting, reviews, and a maker dashboard. Optional placement requests are reviewed separately.'],
+ ['Is a website badge required?','New free launches require a badge or followed link to their product page on the listed website before approval. Their product-page backlink remains followed while the badge check is valid and is rechecked weekly on access. Verified Premium skips this requirement. Existing listings keep their previous terms.'],
  ['How are products ranked?','The weekly board uses community upvotes. Promoted launches may appear above standard listings and carry a visible badge.'],
  ['Can I edit my product?','Yes. Open Products in your workspace and choose Edit. Updated submissions return to moderation before appearing publicly.'],
  ['What happens after launch week?','Your product page remains available, and the weekly board stays accessible in the archive.'],
